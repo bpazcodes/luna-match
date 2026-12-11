@@ -1,6 +1,6 @@
 import { z } from "zod";
 import { CREDENTIAL_IDS, TIME_SLOT_IDS } from "../vocabulary";
-import { FEATURE_IDS, RELAXABLE_PREFERENCES } from "./engine-config";
+import { FEATURE_IDS, OverrideSchema, RELAXABLE_PREFERENCES } from "./engine-config";
 import { PatientIntakeSchema } from "./intake";
 
 // ── Patient-facing result (POST /match) ─────────────────────────────────────
@@ -60,9 +60,16 @@ export const RelaxationSchema = z.object({
 });
 export type Relaxation = z.infer<typeof RelaxationSchema>;
 
+export const MATCH_SOURCES = ["intake", "rematch"] as const;
+
 export const MatchResponseSchema = z.object({
   match_id: z.string(),
   created_at: z.iso.datetime(),
+  /** Random reference for this patient journey (booking, feedback, re-match). Not identity. */
+  patient_ref: z.string(),
+  source: z.enum(MATCH_SOURCES),
+  /** The preferences these results were computed for (for "adjust your preferences"). */
+  intake: z.lazy(() => PatientIntakeSchema),
   results: z.array(MatchResultSchema),
   relaxations: z.array(RelaxationSchema),
   /** Shown when urgency is "immediate": 988 + Care Navigator, calmly worded. */
@@ -120,7 +127,13 @@ export const AvailabilitySnapshotSchema = z.record(
 );
 export type AvailabilitySnapshot = z.infer<typeof AvailabilitySnapshotSchema>;
 
-export const MATCH_SOURCES = ["intake", "rematch", "ops_preview", "replay"] as const;
+/** The parts of a clinician's record that change at runtime. */
+export const LoadSnapshotSchema = z.object({
+  active_patients: z.number().int(),
+  matches_last_7d: z.number().int(),
+  accepting_new_patients: z.boolean(),
+});
+export type LoadSnapshot = z.infer<typeof LoadSnapshotSchema>;
 
 /** One row per match request: everything needed to explain and reproduce the decision. */
 export const MatchRunSchema = z.object({
@@ -137,6 +150,15 @@ export const MatchRunSchema = z.object({
   results: z.array(MatchResultSchema),
   relaxations: z.array(RelaxationSchema),
   overrides_applied: z.array(z.object({ override_id: z.string(), clinician_id: z.string() })),
+  /** Every override in force when the match ran (replay uses exactly these). */
+  overrides_active: z.array(OverrideSchema),
+  /** Live load per clinician when the match ran (replay uses exactly these). */
+  load_snapshot: z.record(z.string(), LoadSnapshotSchema),
+  /** Re-match context: excluded clinicians, or the current clinician kept first. */
+  context: z.object({
+    exclude_clinician_ids: z.array(z.string()).optional(),
+    pinned_clinician_id: z.string().optional(),
+  }),
   show_crisis_resources: z.boolean(),
   supply_gap: z.boolean(),
   latency_ms: z.number(),

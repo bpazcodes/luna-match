@@ -13,13 +13,19 @@ export const SlotSchema = z.object({
 });
 export type Slot = z.infer<typeof SlotSchema>;
 
+export const BOOKING_STATUSES = ["confirmed", "completed", "cancelled", "switched"] as const;
+export type BookingStatus = (typeof BOOKING_STATUSES)[number];
+
 export const BookingSchema = z.object({
   id: z.string(),
   slot_id: z.string(),
   clinician_id: z.string(),
-  match_id: z.string().nullable(),
+  match_id: z.string(),
   patient_ref: z.string(),
-  status: z.enum(["confirmed", "completed", "cancelled"]),
+  start: z.iso.datetime(),
+  end: z.iso.datetime(),
+  /** `switched`: the patient later moved to another clinician. */
+  status: z.enum(BOOKING_STATUSES),
   created_at: z.iso.datetime(),
 });
 export type Booking = z.infer<typeof BookingSchema>;
