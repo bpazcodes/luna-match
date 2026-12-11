@@ -44,6 +44,13 @@ export const MatchResultSchema = z.object({
   /** For close matches: what differs from the patient's preferences, in plain words. */
   differences: z.array(z.string()),
   in_network: z.boolean(),
+  /**
+   * The results-page section this clinician belongs to. Full matches share one group;
+   * close matches are grouped by what they offer and miss, e.g.
+   * "Speak Portuguese · out-of-network" then "In-network · don't speak Portuguese".
+   * Results arrive already ordered by group.
+   */
+  group: z.object({ key: z.string(), label: z.string() }),
 });
 export type MatchResult = z.infer<typeof MatchResultSchema>;
 

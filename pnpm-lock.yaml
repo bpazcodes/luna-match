@@ -11,6 +11,9 @@ importers:
       '@biomejs/biome':
         specifier: ^2.6.10
         version: 2.6.10
+      '@luna/engine':
+        specifier: workspace:*
+        version: link:packages/engine
       '@luna/shared':
         specifier: workspace:*
         version: link:packages/shared

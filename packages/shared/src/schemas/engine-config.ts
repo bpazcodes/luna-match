@@ -55,7 +55,11 @@ export const EngineConfigSchema = z.object({
   /** Feature flags. clinical_depth is the brief's "optional / future" clinical match score. */
   flags: z.object({ clinical_depth: z.boolean() }),
   /** Load balancing may move a clinician's rank score by at most ± this many points. */
-  load_balancing: z.object({ max_nudge_points: z.number().min(0).max(10) }),
+  load_balancing: z.object({
+    max_nudge_points: z.number().min(0).max(10),
+    /** New matches per clinician per week considered "fully loaded" for the recent-matches signal. */
+    weekly_match_target: z.number().int().positive(),
+  }),
   relaxation: z.object({
     /** Relax preferences while fewer than this many clinicians match every preference. */
     min_full_matches: z.number().int().min(1).max(10),
@@ -92,7 +96,7 @@ export const DEFAULT_ENGINE_CONFIG: EngineConfig = {
     },
   },
   flags: { clinical_depth: false },
-  load_balancing: { max_nudge_points: 2.5 },
+  load_balancing: { max_nudge_points: 2.5, weekly_match_target: 6 },
   relaxation: {
     min_full_matches: 3,
     order: ["time_slots", "gender", "specialty", "insurance", "language"],
