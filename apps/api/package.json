@@ -1,0 +1,30 @@
+{
+  "name": "@luna/api",
+  "version": "0.1.0",
+  "private": true,
+  "type": "module",
+  "description": "Matching API, ops API, mock scheduling service and live availability feed",
+  "scripts": {
+    "dev": "tsx watch src/server.ts",
+    "start": "tsx src/server.ts",
+    "build": "tsc -p tsconfig.json",
+    "typecheck": "tsc -p tsconfig.json",
+    "test": "vitest run"
+  },
+  "dependencies": {
+    "@anthropic-ai/sdk": "^1.20.0",
+    "@hono/node-server": "^2.1.11",
+    "@hono/swagger-ui": "^0.6.3",
+    "@hono/zod-openapi": "^1.6.4",
+    "@luna/engine": "workspace:*",
+    "@luna/shared": "workspace:*",
+    "better-sqlite3": "^13.2.0",
+    "drizzle-orm": "^0.45.4",
+    "hono": "^5.0.1"
+  },
+  "devDependencies": {
+    "@types/better-sqlite3": "^9.6.0",
+    "drizzle-kit": "^0.31.11",
+    "tsx": "^4.23.15"
+  }
+}

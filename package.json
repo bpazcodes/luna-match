@@ -1,0 +1,27 @@
+{
+  "name": "luna-match",
+  "private": true,
+  "description": "Smart clinician matching engine: LunaJoy technical challenge",
+  "packageManager": "pnpm@11.14.0",
+  "engines": {
+    "node": ">=24"
+  },
+  "scripts": {
+    "dev": "pnpm --parallel --filter @luna/api --filter @luna/web dev",
+    "build": "pnpm -r build",
+    "typecheck": "pnpm -r typecheck && tsc -p scripts",
+    "test": "pnpm -r test",
+    "lint": "biome check .",
+    "format": "biome check --write .",
+    "gen:clinicians": "tsx scripts/generate-clinicians.ts && biome format --write data/clinicians.json",
+    "report:coverage": "tsx scripts/coverage-report.ts"
+  },
+  "devDependencies": {
+    "@biomejs/biome": "^2.6.10",
+    "@luna/shared": "workspace:*",
+    "@types/node": "^26.6.12",
+    "tsx": "^4.23.15",
+    "typescript": "^7.0.2",
+    "vitest": "^5.1.2"
+  }
+}

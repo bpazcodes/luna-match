@@ -1,0 +1,3807 @@
+[
+  {
+    "id": "clin_001",
+    "full_name": "Simone Washington",
+    "pronouns": "she/her",
+    "gender": "female",
+    "credentials": "LPC",
+    "role": "therapist",
+    "appointment_types": ["therapy"],
+    "licensed_states": ["CA"],
+    "languages": ["english"],
+    "specialties": ["depression", "grief", "life_transitions"],
+    "approach_tags": [],
+    "insurances": ["cigna", "medicaid"],
+    "timezone": "America/Los_Angeles",
+    "years_experience": 11,
+    "bio": "Simone is a licensed professional counselor who supports women through depression, grief and major life transitions. Clients describe sessions as calm, honest and judgment-free.",
+    "max_active_patients": 29,
+    "active_patients": 10,
+    "matches_last_7d": 4,
+    "accepting_new_patients": true,
+    "schedule": [
+      {
+        "day": 1,
+        "start": "09:00",
+        "end": "17:00"
+      },
+      {
+        "day": 2,
+        "start": "17:00",
+        "end": "21:00"
+      },
+      {
+        "day": 3,
+        "start": "09:00",
+        "end": "17:00"
+      },
+      {
+        "day": 4,
+        "start": "09:00",
+        "end": "17:00"
+      }
+    ]
+  },
+  {
+    "id": "clin_002",
+    "full_name": "Sofia Nguyen",
+    "pronouns": "she/her",
+    "gender": "female",
+    "credentials": "LPC",
+    "role": "therapist",
+    "appointment_types": ["therapy"],
+    "licensed_states": ["CA"],
+    "languages": ["english"],
+    "specialties": ["anxiety", "depression", "postpartum", "pregnancy"],
+    "approach_tags": ["perinatal_certified"],
+    "insurances": ["cigna", "humana", "oscar"],
+    "timezone": "America/Los_Angeles",
+    "years_experience": 9,
+    "bio": "Sofia is a licensed professional counselor who supports women through anxiety, depression and the postpartum transition. Certified in perinatal mental health (PMH-C). Every plan is built together, at a pace that feels right.",
+    "max_active_patients": 21,
+    "active_patients": 7,
+    "matches_last_7d": 9,
+    "accepting_new_patients": true,
+    "schedule": [
+      {
+        "day": 1,
+        "start": "08:00",
+        "end": "12:00"
+      },
+      {
+        "day": 2,
+        "start": "08:00",
+        "end": "12:00"
+      },
+      {
+        "day": 2,
+        "start": "17:00",
+        "end": "21:00"
+      },
+      {
+        "day": 3,
+        "start": "08:00",
+        "end": "12:00"
+      },
+      {
+        "day": 3,
+        "start": "17:00",
+        "end": "21:00"
+      },
+      {
+        "day": 4,
+        "start": "08:00",
+        "end": "12:00"
+      },
+      {
+        "day": 4,
+        "start": "17:00",
+        "end": "21:00"
+      },
+      {
+        "day": 5,
+        "start": "17:00",
+        "end": "21:00"
+      }
+    ]
+  },
+  {
+    "id": "clin_003",
+    "full_name": "Renata Navarro",
+    "pronouns": "she/her",
+    "gender": "female",
+    "credentials": "PsyD",
+    "role": "therapist",
+    "appointment_types": ["therapy"],
+    "licensed_states": ["CA", "TX"],
+    "languages": ["english", "spanish", "mandarin"],
+    "specialties": ["anxiety", "postpartum", "pregnancy", "grief"],
+    "approach_tags": ["perinatal_certified", "culturally_responsive"],
+    "insurances": ["bcbs", "oscar", "superior_healthplan"],
+    "timezone": "America/Los_Angeles",
+    "years_experience": 12,
+    "bio": "Renata is a doctor of psychology who supports women through anxiety, the postpartum transition and pregnancy. Certified in perinatal mental health (PMH-C). She focuses on small, steady steps that fit into real life.",
+    "max_active_patients": 30,
+    "active_patients": 25,
+    "matches_last_7d": 7,
+    "accepting_new_patients": true,
+    "schedule": [
+      {
+        "day": 1,
+        "start": "09:00",
+        "end": "17:00"
+      },
+      {
+        "day": 2,
+        "start": "09:00",
+        "end": "17:00"
+      },
+      {
+        "day": 4,
+        "start": "09:00",
+        "end": "17:00"
+      },
+      {
+        "day": 5,
+        "start": "09:00",
+        "end": "17:00"
+      }
+    ]
+  },
+  {
+    "id": "clin_004",
+    "full_name": "Kendra Price",
+    "pronouns": "she/her",
+    "gender": "female",
+    "credentials": "LCSW",
+    "role": "therapist",
+    "appointment_types": ["therapy"],
+    "licensed_states": ["CA"],
+    "languages": ["english"],
+    "specialties": ["anxiety", "life_transitions", "menopause"],
+    "approach_tags": [],
+    "insurances": ["humana", "medicare"],
+    "timezone": "America/Los_Angeles",
+    "years_experience": 24,
+    "bio": "Kendra is a licensed clinical social worker who supports women through anxiety, major life transitions and the menopause transition. Sessions are warm, collaborative and practical.",
+    "max_active_patients": 23,
+    "active_patients": 18,
+    "matches_last_7d": 7,
+    "accepting_new_patients": true,
+    "schedule": [
+      {
+        "day": 1,
+        "start": "08:00",
+        "end": "17:00"
+      },
+      {
+        "day": 2,
+        "start": "08:00",
+        "end": "17:00"
+      },
+      {
+        "day": 3,
+        "start": "08:00",
+        "end": "12:00"
+      },
+      {
+        "day": 4,
+        "start": "12:00",
+        "end": "17:00"
+      }
+    ]
+  },
+  {
+    "id": "clin_005",
+    "full_name": "Jade Ortega",
+    "pronouns": "she/her",
+    "gender": "female",
+    "credentials": "LPC",
+    "role": "therapist",
+    "appointment_types": ["therapy"],
+    "licensed_states": ["CA"],
+    "languages": ["english", "spanish"],
+    "specialties": ["pregnancy_loss", "trauma", "menopause"],
+    "approach_tags": ["lgbtq_affirming", "culturally_responsive"],
+    "insurances": ["cigna", "medicare"],
+    "timezone": "America/Los_Angeles",
+    "years_experience": 3,
+    "bio": "Jade is a licensed professional counselor who supports women through pregnancy loss, trauma and the menopause transition. Expect a grounded, down-to-earth space to be fully yourself.",
+    "max_active_patients": 19,
+    "active_patients": 9,
+    "matches_last_7d": 2,
+    "accepting_new_patients": true,
+    "schedule": [
+      {
+        "day": 1,
+        "start": "12:00",
+        "end": "21:00"
+      },
+      {
+        "day": 2,
+        "start": "12:00",
+        "end": "21:00"
+      },
+      {
+        "day": 3,
+        "start": "17:00",
+        "end": "21:00"
+      },
+      {
+        "day": 4,
+        "start": "12:00",
+        "end": "17:00"
+      },
+      {
+        "day": 5,
+        "start": "12:00",
+        "end": "17:00"
+      }
+    ]
+  },
+  {
+    "id": "clin_006",
+    "full_name": "Ximena Warren",
+    "pronouns": "she/her",
+    "gender": "female",
+    "credentials": "LPC",
+    "role": "therapist",
+    "appointment_types": ["therapy"],
+    "licensed_states": ["CA", "TX"],
+    "languages": ["english"],
+    "specialties": ["pregnancy", "pregnancy_loss", "grief", "parenting"],
+    "approach_tags": ["perinatal_certified", "lgbtq_affirming"],
+    "insurances": ["bcbs", "cigna", "optum", "oscar", "medicaid"],
+    "timezone": "America/Los_Angeles",
+    "years_experience": 22,
+    "bio": "Ximena is a licensed professional counselor who supports women through pregnancy, pregnancy loss and grief. Certified in perinatal mental health (PMH-C). The work blends evidence-based tools with genuine compassion.",
+    "max_active_patients": 27,
+    "active_patients": 20,
+    "matches_last_7d": 5,
+    "accepting_new_patients": true,
+    "schedule": [
+      {
+        "day": 1,
+        "start": "08:00",
+        "end": "12:00"
+      },
+      {
+        "day": 1,
+        "start": "17:00",
+        "end": "21:00"
+      },
+      {
+        "day": 2,
+        "start": "08:00",
+        "end": "12:00"
+      },
+      {
+        "day": 2,
+        "start": "17:00",
+        "end": "21:00"
+      },
+      {
+        "day": 3,
+        "start": "08:00",
+        "end": "12:00"
+      },
+      {
+        "day": 4,
+        "start": "08:00",
+        "end": "12:00"
+      }
+    ]
+  },
+  {
+    "id": "clin_007",
+    "full_name": "Victor Martinez",
+    "pronouns": "he/him",
+    "gender": "male",
+    "credentials": "LPC",
+    "role": "therapist",
+    "appointment_types": ["therapy"],
+    "licensed_states": ["CA", "TX"],
+    "languages": ["english", "spanish"],
+    "specialties": ["anxiety", "depression", "postpartum", "trauma", "grief", "life_transitions"],
+    "approach_tags": ["culturally_responsive"],
+    "insurances": ["aetna", "bcbs", "medicare"],
+    "timezone": "America/Los_Angeles",
+    "years_experience": 5,
+    "bio": "Victor is a licensed professional counselor who supports women through anxiety, depression and the postpartum transition. Sessions are warm, collaborative and practical.",
+    "max_active_patients": 23,
+    "active_patients": 13,
+    "matches_last_7d": 4,
+    "accepting_new_patients": true,
+    "schedule": [
+      {
+        "day": 1,
+        "start": "17:00",
+        "end": "21:00"
+      },
+      {
+        "day": 2,
+        "start": "17:00",
+        "end": "21:00"
+      },
+      {
+        "day": 5,
+        "start": "17:00",
+        "end": "21:00"
+      }
+    ]
+  },
+  {
+    "id": "clin_008",
+    "full_name": "Jasmine Osei",
+    "pronouns": "she/her",
+    "gender": "female",
+    "credentials": "LMFT",
+    "role": "therapist",
+    "appointment_types": ["therapy"],
+    "licensed_states": ["CA", "TX"],
+    "languages": ["english", "spanish"],
+    "specialties": ["postpartum", "pregnancy_loss", "ocd"],
+    "approach_tags": ["trauma_informed", "culturally_responsive"],
+    "insurances": ["bcbs", "cigna", "unitedhealthcare"],
+    "timezone": "America/Los_Angeles",
+    "years_experience": 15,
+    "bio": "Jasmine is a licensed marriage & family therapist who supports women through the postpartum transition, pregnancy loss and OCD. Every plan is built together, at a pace that feels right.",
+    "max_active_patients": 27,
+    "active_patients": 27,
+    "matches_last_7d": 4,
+    "accepting_new_patients": false,
+    "schedule": [
+      {
+        "day": 1,
+        "start": "09:00",
+        "end": "17:00"
+      },
+      {
+        "day": 2,
+        "start": "09:00",
+        "end": "17:00"
+      },
+      {
+        "day": 3,
+        "start": "09:00",
+        "end": "17:00"
+      },
+      {
+        "day": 5,
+        "start": "09:00",
+        "end": "17:00"
+      },
+      {
+        "day": 6,
+        "start": "09:00",
+        "end": "13:00"
+      }
+    ]
+  },
+  {
+    "id": "clin_009",
+    "full_name": "Wen Iyer",
+    "pronouns": "she/her",
+    "gender": "female",
+    "credentials": "LMFT",
+    "role": "therapist",
+    "appointment_types": ["therapy"],
+    "licensed_states": ["CA", "TX"],
+    "languages": ["english"],
+    "specialties": ["anxiety", "postpartum", "pregnancy", "life_transitions"],
+    "approach_tags": ["trauma_informed"],
+    "insurances": ["bcbs", "optum", "superior_healthplan"],
+    "timezone": "America/Los_Angeles",
+    "years_experience": 14,
+    "bio": "Wen is a licensed marriage & family therapist who supports women through anxiety, the postpartum transition and pregnancy. Expect a grounded, down-to-earth space to be fully yourself.",
+    "max_active_patients": 23,
+    "active_patients": 17,
+    "matches_last_7d": 5,
+    "accepting_new_patients": true,
+    "schedule": [
+      {
+        "day": 3,
+        "start": "12:00",
+        "end": "17:00"
+      },
+      {
+        "day": 4,
+        "start": "12:00",
+        "end": "17:00"
+      }
+    ]
+  },
+  {
+    "id": "clin_010",
+    "full_name": "Ingrid Herrera",
+    "pronouns": "she/her",
+    "gender": "female",
+    "credentials": "MD",
+    "role": "prescriber",
+    "appointment_types": ["medication"],
+    "licensed_states": ["CA", "TX"],
+    "languages": ["english", "spanish"],
+    "specialties": ["anxiety", "depression", "postpartum", "adhd", "trauma"],
+    "approach_tags": ["trauma_informed"],
+    "insurances": ["bcbs", "ambetter"],
+    "timezone": "America/Los_Angeles",
+    "years_experience": 23,
+    "bio": "Ingrid is a psychiatrist (MD) who supports women through anxiety, depression and the postpartum transition. She focuses on small, steady steps that fit into real life.",
+    "max_active_patients": 83,
+    "active_patients": 49,
+    "matches_last_7d": 2,
+    "accepting_new_patients": true,
+    "schedule": [
+      {
+        "day": 2,
+        "start": "09:00",
+        "end": "17:00"
+      },
+      {
+        "day": 3,
+        "start": "09:00",
+        "end": "17:00"
+      },
+      {
+        "day": 4,
+        "start": "09:00",
+        "end": "17:00"
+      }
+    ]
+  },
+  {
+    "id": "clin_011",
+    "full_name": "Alicia Gutierrez",
+    "pronouns": "she/her",
+    "gender": "female",
+    "credentials": "MD",
+    "role": "prescriber",
+    "appointment_types": ["medication"],
+    "licensed_states": ["CA"],
+    "languages": ["english", "spanish"],
+    "specialties": ["anxiety", "depression", "postpartum", "pregnancy", "adhd"],
+    "approach_tags": [],
+    "insurances": ["aetna", "bcbs", "optum"],
+    "timezone": "America/Los_Angeles",
+    "years_experience": 16,
+    "bio": "Alicia is a psychiatrist (MD) who supports women through anxiety, depression and the postpartum transition. Expect a grounded, down-to-earth space to be fully yourself.",
+    "max_active_patients": 63,
+    "active_patients": 59,
+    "matches_last_7d": 5,
+    "accepting_new_patients": true,
+    "schedule": [
+      {
+        "day": 1,
+        "start": "09:00",
+        "end": "17:00"
+      },
+      {
+        "day": 2,
+        "start": "09:00",
+        "end": "17:00"
+      },
+      {
+        "day": 4,
+        "start": "09:00",
+        "end": "17:00"
+      },
+      {
+        "day": 5,
+        "start": "09:00",
+        "end": "17:00"
+      }
+    ]
+  },
+  {
+    "id": "clin_012",
+    "full_name": "Julia Ellis",
+    "pronouns": "she/her",
+    "gender": "female",
+    "credentials": "PMHNP-BC",
+    "role": "prescriber",
+    "appointment_types": ["medication"],
+    "licensed_states": ["CA"],
+    "languages": ["english", "mandarin"],
+    "specialties": ["anxiety", "postpartum", "pregnancy", "ocd"],
+    "approach_tags": [
+      "perinatal_certified",
+      "trauma_informed",
+      "lgbtq_affirming",
+      "culturally_responsive"
+    ],
+    "insurances": ["bcbs", "optum", "humana", "oscar"],
+    "timezone": "America/Los_Angeles",
+    "years_experience": 20,
+    "bio": "Julia is a psychiatric mental health nurse practitioner who supports women through anxiety, the postpartum transition and pregnancy. Certified in perinatal mental health (PMH-C). Sessions are warm, collaborative and practical.",
+    "max_active_patients": 105,
+    "active_patients": 105,
+    "matches_last_7d": 3,
+    "accepting_new_patients": false,
+    "schedule": [
+      {
+        "day": 1,
+        "start": "17:00",
+        "end": "21:00"
+      },
+      {
+        "day": 4,
+        "start": "17:00",
+        "end": "21:00"
+      },
+      {
+        "day": 6,
+        "start": "09:00",
+        "end": "13:00"
+      }
+    ]
+  },
+  {
+    "id": "clin_013",
+    "full_name": "Andre Shah",
+    "pronouns": "he/him",
+    "gender": "male",
+    "credentials": "LCSW",
+    "role": "therapist",
+    "appointment_types": ["therapy"],
+    "licensed_states": ["NY", "NJ"],
+    "languages": ["english"],
+    "specialties": ["anxiety", "depression", "menopause", "grief", "adhd"],
+    "approach_tags": ["trauma_informed", "culturally_responsive"],
+    "insurances": ["cigna", "unitedhealthcare", "fidelis_care"],
+    "timezone": "America/New_York",
+    "years_experience": 5,
+    "bio": "Andre is a licensed clinical social worker who supports women through anxiety, depression and the menopause transition. Clients describe sessions as calm, honest and judgment-free.",
+    "max_active_patients": 29,
+    "active_patients": 21,
+    "matches_last_7d": 6,
+    "accepting_new_patients": true,
+    "schedule": [
+      {
+        "day": 1,
+        "start": "12:00",
+        "end": "17:00"
+      },
+      {
+        "day": 2,
+        "start": "12:00",
+        "end": "17:00"
+      },
+      {
+        "day": 3,
+        "start": "12:00",
+        "end": "17:00"
+      },
+      {
+        "day": 4,
+        "start": "12:00",
+        "end": "17:00"
+      }
+    ]
+  },
+  {
+    "id": "clin_014",
+    "full_name": "Lauren Kapoor",
+    "pronouns": "she/her",
+    "gender": "female",
+    "credentials": "LCSW",
+    "role": "therapist",
+    "appointment_types": ["therapy"],
+    "licensed_states": ["NY"],
+    "languages": ["english"],
+    "specialties": ["anxiety", "postpartum", "pregnancy", "birth_trauma", "trauma", "menopause"],
+    "approach_tags": ["perinatal_certified", "trauma_informed"],
+    "insurances": ["bcbs", "cigna", "optum", "medicare", "fidelis_care"],
+    "timezone": "America/New_York",
+    "years_experience": 20,
+    "bio": "Lauren is a licensed clinical social worker who supports women through anxiety, the postpartum transition and pregnancy. Certified in perinatal mental health (PMH-C). She focuses on small, steady steps that fit into real life.",
+    "max_active_patients": 24,
+    "active_patients": 24,
+    "matches_last_7d": 6,
+    "accepting_new_patients": false,
+    "schedule": [
+      {
+        "day": 1,
+        "start": "12:00",
+        "end": "21:00"
+      },
+      {
+        "day": 3,
+        "start": "12:00",
+        "end": "17:00"
+      },
+      {
+        "day": 4,
+        "start": "17:00",
+        "end": "21:00"
+      }
+    ]
+  },
+  {
+    "id": "clin_015",
+    "full_name": "Isabel Bennett",
+    "pronouns": "she/her",
+    "gender": "female",
+    "credentials": "LMFT",
+    "role": "therapist",
+    "appointment_types": ["therapy"],
+    "licensed_states": ["NY", "NJ", "PA"],
+    "languages": ["english"],
+    "specialties": [
+      "anxiety",
+      "depression",
+      "postpartum",
+      "infertility",
+      "pregnancy_loss",
+      "couples"
+    ],
+    "approach_tags": [],
+    "insurances": ["aetna", "bcbs", "cigna", "oscar", "medicaid", "horizon_bcbs"],
+    "timezone": "America/New_York",
+    "years_experience": 19,
+    "bio": "Isabel is a licensed marriage & family therapist who supports women through anxiety, depression and the postpartum transition. Clients describe sessions as calm, honest and judgment-free.",
+    "max_active_patients": 20,
+    "active_patients": 20,
+    "matches_last_7d": 7,
+    "accepting_new_patients": false,
+    "schedule": [
+      {
+        "day": 1,
+        "start": "09:00",
+        "end": "17:00"
+      },
+      {
+        "day": 2,
+        "start": "09:00",
+        "end": "17:00"
+      },
+      {
+        "day": 3,
+        "start": "09:00",
+        "end": "17:00"
+      },
+      {
+        "day": 4,
+        "start": "09:00",
+        "end": "17:00"
+      }
+    ]
+  },
+  {
+    "id": "clin_016",
+    "full_name": "Sage Martinez",
+    "pronouns": "they/them",
+    "gender": "nonbinary",
+    "credentials": "PsyD",
+    "role": "therapist",
+    "appointment_types": ["therapy"],
+    "licensed_states": ["NY"],
+    "languages": ["english", "spanish"],
+    "specialties": ["depression", "postpartum", "menopause", "life_transitions"],
+    "approach_tags": [],
+    "insurances": ["aetna", "bcbs", "humana", "fidelis_care"],
+    "timezone": "America/New_York",
+    "years_experience": 20,
+    "bio": "Sage is a doctor of psychology who supports women through depression, the postpartum transition and the menopause transition. Sessions are warm, collaborative and practical.",
+    "max_active_patients": 20,
+    "active_patients": 17,
+    "matches_last_7d": 6,
+    "accepting_new_patients": true,
+    "schedule": [
+      {
+        "day": 1,
+        "start": "17:00",
+        "end": "21:00"
+      },
+      {
+        "day": 2,
+        "start": "17:00",
+        "end": "21:00"
+      },
+      {
+        "day": 3,
+        "start": "17:00",
+        "end": "21:00"
+      },
+      {
+        "day": 6,
+        "start": "09:00",
+        "end": "13:00"
+      }
+    ]
+  },
+  {
+    "id": "clin_017",
+    "full_name": "Rowan Price",
+    "pronouns": "they/them",
+    "gender": "nonbinary",
+    "credentials": "LCSW",
+    "role": "therapist",
+    "appointment_types": ["therapy"],
+    "licensed_states": ["NY"],
+    "languages": ["english"],
+    "specialties": ["anxiety", "depression", "pregnancy", "trauma", "menopause", "grief"],
+    "approach_tags": ["lgbtq_affirming"],
+    "insurances": ["aetna", "bcbs", "humana", "medicare", "medicaid"],
+    "timezone": "America/New_York",
+    "years_experience": 16,
+    "bio": "Rowan is a licensed clinical social worker who supports women through anxiety, depression and pregnancy. Clients describe sessions as calm, honest and judgment-free.",
+    "max_active_patients": 29,
+    "active_patients": 26,
+    "matches_last_7d": 0,
+    "accepting_new_patients": true,
+    "schedule": [
+      {
+        "day": 3,
+        "start": "09:00",
+        "end": "17:00"
+      },
+      {
+        "day": 4,
+        "start": "09:00",
+        "end": "17:00"
+      },
+      {
+        "day": 5,
+        "start": "09:00",
+        "end": "17:00"
+      }
+    ]
+  },
+  {
+    "id": "clin_018",
+    "full_name": "Wen Young",
+    "pronouns": "she/her",
+    "gender": "female",
+    "credentials": "PsyD",
+    "role": "therapist",
+    "appointment_types": ["therapy"],
+    "licensed_states": ["NY"],
+    "languages": ["english"],
+    "specialties": ["anxiety", "depression", "postpartum", "pregnancy"],
+    "approach_tags": ["trauma_informed", "lgbtq_affirming"],
+    "insurances": ["cigna", "oscar", "fidelis_care"],
+    "timezone": "America/New_York",
+    "years_experience": 9,
+    "bio": "Wen is a doctor of psychology who supports women through anxiety, depression and the postpartum transition. The work blends evidence-based tools with genuine compassion.",
+    "max_active_patients": 18,
+    "active_patients": 7,
+    "matches_last_7d": 3,
+    "accepting_new_patients": true,
+    "schedule": [
+      {
+        "day": 1,
+        "start": "17:00",
+        "end": "21:00"
+      },
+      {
+        "day": 2,
+        "start": "09:00",
+        "end": "17:00"
+      },
+      {
+        "day": 3,
+        "start": "09:00",
+        "end": "17:00"
+      },
+      {
+        "day": 4,
+        "start": "09:00",
+        "end": "17:00"
+      },
+      {
+        "day": 5,
+        "start": "09:00",
+        "end": "17:00"
+      },
+      {
+        "day": 6,
+        "start": "09:00",
+        "end": "13:00"
+      }
+    ]
+  },
+  {
+    "id": "clin_019",
+    "full_name": "Hannah Adams",
+    "pronouns": "she/her",
+    "gender": "female",
+    "credentials": "LMFT",
+    "role": "therapist",
+    "appointment_types": ["therapy"],
+    "licensed_states": ["NY"],
+    "languages": ["english"],
+    "specialties": ["anxiety", "pregnancy", "infertility", "pregnancy_loss"],
+    "approach_tags": [],
+    "insurances": ["optum", "medicaid"],
+    "timezone": "America/New_York",
+    "years_experience": 11,
+    "bio": "Hannah is a licensed marriage & family therapist who supports women through anxiety, pregnancy and fertility challenges. Every plan is built together, at a pace that feels right.",
+    "max_active_patients": 24,
+    "active_patients": 17,
+    "matches_last_7d": 5,
+    "accepting_new_patients": true,
+    "schedule": [
+      {
+        "day": 1,
+        "start": "08:00",
+        "end": "12:00"
+      },
+      {
+        "day": 2,
+        "start": "08:00",
+        "end": "12:00"
+      },
+      {
+        "day": 2,
+        "start": "17:00",
+        "end": "21:00"
+      },
+      {
+        "day": 3,
+        "start": "08:00",
+        "end": "12:00"
+      },
+      {
+        "day": 4,
+        "start": "08:00",
+        "end": "12:00"
+      },
+      {
+        "day": 4,
+        "start": "17:00",
+        "end": "21:00"
+      },
+      {
+        "day": 5,
+        "start": "08:00",
+        "end": "12:00"
+      },
+      {
+        "day": 5,
+        "start": "17:00",
+        "end": "21:00"
+      },
+      {
+        "day": 6,
+        "start": "09:00",
+        "end": "13:00"
+      }
+    ]
+  },
+  {
+    "id": "clin_020",
+    "full_name": "Nicole Novak",
+    "pronouns": "she/her",
+    "gender": "female",
+    "credentials": "LPC",
+    "role": "therapist",
+    "appointment_types": ["therapy"],
+    "licensed_states": ["NY", "NJ"],
+    "languages": ["english"],
+    "specialties": ["anxiety", "pregnancy_loss", "birth_trauma", "ocd"],
+    "approach_tags": ["culturally_responsive"],
+    "insurances": ["aetna", "bcbs", "cigna", "unitedhealthcare", "humana", "horizon_bcbs"],
+    "timezone": "America/New_York",
+    "years_experience": 7,
+    "bio": "Nicole is a licensed professional counselor who supports women through anxiety, pregnancy loss and birth trauma. Expect a grounded, down-to-earth space to be fully yourself.",
+    "max_active_patients": 18,
+    "active_patients": 13,
+    "matches_last_7d": 0,
+    "accepting_new_patients": true,
+    "schedule": [
+      {
+        "day": 1,
+        "start": "17:00",
+        "end": "21:00"
+      },
+      {
+        "day": 2,
+        "start": "09:00",
+        "end": "17:00"
+      },
+      {
+        "day": 3,
+        "start": "09:00",
+        "end": "17:00"
+      },
+      {
+        "day": 4,
+        "start": "17:00",
+        "end": "21:00"
+      },
+      {
+        "day": 5,
+        "start": "09:00",
+        "end": "17:00"
+      }
+    ]
+  },
+  {
+    "id": "clin_021",
+    "full_name": "Erin Shah",
+    "pronouns": "she/her",
+    "gender": "female",
+    "credentials": "PsyD",
+    "role": "therapist",
+    "appointment_types": ["therapy"],
+    "licensed_states": ["NY"],
+    "languages": ["english"],
+    "specialties": ["depression", "postpartum", "pregnancy", "trauma", "life_transitions", "adhd"],
+    "approach_tags": ["perinatal_certified"],
+    "insurances": ["aetna", "optum", "medicare", "medicaid", "tricare"],
+    "timezone": "America/New_York",
+    "years_experience": 17,
+    "bio": "Erin is a doctor of psychology who supports women through depression, the postpartum transition and pregnancy. Certified in perinatal mental health (PMH-C). She focuses on small, steady steps that fit into real life.",
+    "max_active_patients": 30,
+    "active_patients": 16,
+    "matches_last_7d": 0,
+    "accepting_new_patients": true,
+    "schedule": [
+      {
+        "day": 1,
+        "start": "12:00",
+        "end": "17:00"
+      },
+      {
+        "day": 2,
+        "start": "12:00",
+        "end": "17:00"
+      },
+      {
+        "day": 4,
+        "start": "12:00",
+        "end": "17:00"
+      }
+    ]
+  },
+  {
+    "id": "clin_022",
+    "full_name": "Renata Jimenez",
+    "pronouns": "she/her",
+    "gender": "female",
+    "credentials": "MD",
+    "role": "prescriber",
+    "appointment_types": ["medication"],
+    "licensed_states": ["NY"],
+    "languages": ["english", "spanish"],
+    "specialties": ["anxiety", "depression", "postpartum", "pregnancy", "ocd", "adhd"],
+    "approach_tags": ["perinatal_certified", "trauma_informed", "culturally_responsive"],
+    "insurances": ["bcbs", "cigna", "optum", "humana", "fidelis_care"],
+    "timezone": "America/New_York",
+    "years_experience": 17,
+    "bio": "Renata is a psychiatrist (MD) who supports women through anxiety, depression and the postpartum transition. Certified in perinatal mental health (PMH-C). Sessions are warm, collaborative and practical.",
+    "max_active_patients": 108,
+    "active_patients": 100,
+    "matches_last_7d": 2,
+    "accepting_new_patients": true,
+    "schedule": [
+      {
+        "day": 1,
+        "start": "08:00",
+        "end": "17:00"
+      },
+      {
+        "day": 2,
+        "start": "08:00",
+        "end": "17:00"
+      },
+      {
+        "day": 3,
+        "start": "08:00",
+        "end": "12:00"
+      },
+      {
+        "day": 4,
+        "start": "08:00",
+        "end": "17:00"
+      },
+      {
+        "day": 5,
+        "start": "08:00",
+        "end": "17:00"
+      },
+      {
+        "day": 6,
+        "start": "09:00",
+        "end": "13:00"
+      }
+    ]
+  },
+  {
+    "id": "clin_023",
+    "full_name": "Beatriz Washington",
+    "pronouns": "she/her",
+    "gender": "female",
+    "credentials": "PMHNP-BC",
+    "role": "prescriber",
+    "appointment_types": ["medication"],
+    "licensed_states": ["NY"],
+    "languages": ["english", "haitian_creole"],
+    "specialties": ["anxiety", "depression", "menopause"],
+    "approach_tags": ["culturally_responsive"],
+    "insurances": ["bcbs", "cigna", "unitedhealthcare", "medicare", "tricare", "fidelis_care"],
+    "timezone": "America/New_York",
+    "years_experience": 23,
+    "bio": "Beatriz is a psychiatric mental health nurse practitioner who supports women through anxiety, depression and the menopause transition. She focuses on small, steady steps that fit into real life.",
+    "max_active_patients": 108,
+    "active_patients": 97,
+    "matches_last_7d": 0,
+    "accepting_new_patients": true,
+    "schedule": [
+      {
+        "day": 2,
+        "start": "08:00",
+        "end": "12:00"
+      },
+      {
+        "day": 3,
+        "start": "08:00",
+        "end": "12:00"
+      },
+      {
+        "day": 4,
+        "start": "08:00",
+        "end": "12:00"
+      }
+    ]
+  },
+  {
+    "id": "clin_024",
+    "full_name": "Vanessa Salazar",
+    "pronouns": "she/her",
+    "gender": "female",
+    "credentials": "PMHNP-BC",
+    "role": "prescriber",
+    "appointment_types": ["medication"],
+    "licensed_states": ["NY", "NJ"],
+    "languages": ["english", "spanish", "mandarin"],
+    "specialties": ["anxiety", "postpartum", "pregnancy", "ocd", "menopause"],
+    "approach_tags": ["perinatal_certified", "culturally_responsive"],
+    "insurances": ["bcbs", "unitedhealthcare", "optum", "oscar", "horizon_bcbs", "fidelis_care"],
+    "timezone": "America/New_York",
+    "years_experience": 3,
+    "bio": "Vanessa is a psychiatric mental health nurse practitioner who supports women through anxiety, the postpartum transition and pregnancy. Certified in perinatal mental health (PMH-C). The work blends evidence-based tools with genuine compassion.",
+    "max_active_patients": 88,
+    "active_patients": 57,
+    "matches_last_7d": 2,
+    "accepting_new_patients": true,
+    "schedule": [
+      {
+        "day": 1,
+        "start": "12:00",
+        "end": "17:00"
+      },
+      {
+        "day": 3,
+        "start": "12:00",
+        "end": "21:00"
+      },
+      {
+        "day": 4,
+        "start": "12:00",
+        "end": "21:00"
+      },
+      {
+        "day": 5,
+        "start": "12:00",
+        "end": "21:00"
+      }
+    ]
+  },
+  {
+    "id": "clin_025",
+    "full_name": "Erin Novak",
+    "pronouns": "she/her",
+    "gender": "female",
+    "credentials": "LCSW",
+    "role": "therapist",
+    "appointment_types": ["therapy"],
+    "licensed_states": ["TX"],
+    "languages": ["english"],
+    "specialties": ["anxiety", "postpartum", "birth_trauma", "grief", "parenting"],
+    "approach_tags": ["trauma_informed", "lgbtq_affirming"],
+    "insurances": [],
+    "timezone": "America/Chicago",
+    "years_experience": 14,
+    "bio": "Erin is a licensed clinical social worker who supports women through anxiety, the postpartum transition and birth trauma. Expect a grounded, down-to-earth space to be fully yourself.",
+    "max_active_patients": 23,
+    "active_patients": 18,
+    "matches_last_7d": 0,
+    "accepting_new_patients": true,
+    "schedule": [
+      {
+        "day": 1,
+        "start": "12:00",
+        "end": "17:00"
+      },
+      {
+        "day": 2,
+        "start": "12:00",
+        "end": "17:00"
+      },
+      {
+        "day": 3,
+        "start": "12:00",
+        "end": "17:00"
+      },
+      {
+        "day": 5,
+        "start": "12:00",
+        "end": "17:00"
+      }
+    ]
+  },
+  {
+    "id": "clin_026",
+    "full_name": "Hannah Salazar",
+    "pronouns": "she/her",
+    "gender": "female",
+    "credentials": "LPC",
+    "role": "therapist",
+    "appointment_types": ["therapy"],
+    "licensed_states": ["TX"],
+    "languages": ["english", "spanish"],
+    "specialties": ["anxiety", "postpartum", "pregnancy_loss", "grief"],
+    "approach_tags": ["culturally_responsive"],
+    "insurances": ["aetna", "bcbs", "unitedhealthcare", "optum", "superior_healthplan"],
+    "timezone": "America/Chicago",
+    "years_experience": 17,
+    "bio": "Hannah is a licensed professional counselor who supports women through anxiety, the postpartum transition and pregnancy loss. Expect a grounded, down-to-earth space to be fully yourself.",
+    "max_active_patients": 23,
+    "active_patients": 15,
+    "matches_last_7d": 0,
+    "accepting_new_patients": true,
+    "schedule": [
+      {
+        "day": 1,
+        "start": "08:00",
+        "end": "12:00"
+      },
+      {
+        "day": 2,
+        "start": "08:00",
+        "end": "12:00"
+      },
+      {
+        "day": 3,
+        "start": "08:00",
+        "end": "12:00"
+      },
+      {
+        "day": 4,
+        "start": "08:00",
+        "end": "12:00"
+      }
+    ]
+  },
+  {
+    "id": "clin_027",
+    "full_name": "Marisol Morgan",
+    "pronouns": "she/her",
+    "gender": "female",
+    "credentials": "LMFT",
+    "role": "therapist",
+    "appointment_types": ["therapy"],
+    "licensed_states": ["TX", "FL"],
+    "languages": ["english"],
+    "specialties": [
+      "anxiety",
+      "postpartum",
+      "pregnancy",
+      "life_transitions",
+      "parenting",
+      "couples"
+    ],
+    "approach_tags": ["perinatal_certified", "trauma_informed", "lgbtq_affirming"],
+    "insurances": ["cigna", "oscar", "superior_healthplan"],
+    "timezone": "America/Chicago",
+    "years_experience": 11,
+    "bio": "Marisol is a licensed marriage & family therapist who supports women through anxiety, the postpartum transition and pregnancy. Certified in perinatal mental health (PMH-C). She focuses on small, steady steps that fit into real life.",
+    "max_active_patients": 26,
+    "active_patients": 9,
+    "matches_last_7d": 6,
+    "accepting_new_patients": true,
+    "schedule": [
+      {
+        "day": 1,
+        "start": "09:00",
+        "end": "17:00"
+      },
+      {
+        "day": 2,
+        "start": "09:00",
+        "end": "17:00"
+      },
+      {
+        "day": 3,
+        "start": "09:00",
+        "end": "17:00"
+      },
+      {
+        "day": 4,
+        "start": "09:00",
+        "end": "17:00"
+      },
+      {
+        "day": 6,
+        "start": "09:00",
+        "end": "13:00"
+      }
+    ]
+  },
+  {
+    "id": "clin_028",
+    "full_name": "Simone Delaney",
+    "pronouns": "she/her",
+    "gender": "female",
+    "credentials": "LCSW",
+    "role": "therapist",
+    "appointment_types": ["therapy"],
+    "licensed_states": ["TX", "FL"],
+    "languages": ["english"],
+    "specialties": ["anxiety", "depression", "postpartum", "birth_trauma", "trauma", "grief"],
+    "approach_tags": ["trauma_informed"],
+    "insurances": ["aetna", "bcbs", "unitedhealthcare", "humana", "superior_healthplan"],
+    "timezone": "America/Chicago",
+    "years_experience": 9,
+    "bio": "Simone is a licensed clinical social worker who supports women through anxiety, depression and the postpartum transition. Sessions are warm, collaborative and practical.",
+    "max_active_patients": 18,
+    "active_patients": 6,
+    "matches_last_7d": 3,
+    "accepting_new_patients": true,
+    "schedule": [
+      {
+        "day": 3,
+        "start": "08:00",
+        "end": "12:00"
+      },
+      {
+        "day": 4,
+        "start": "08:00",
+        "end": "12:00"
+      },
+      {
+        "day": 5,
+        "start": "08:00",
+        "end": "12:00"
+      }
+    ]
+  },
+  {
+    "id": "clin_029",
+    "full_name": "Quinn Shah",
+    "pronouns": "they/them",
+    "gender": "nonbinary",
+    "credentials": "LCSW",
+    "role": "therapist",
+    "appointment_types": ["therapy"],
+    "licensed_states": ["TX", "FL"],
+    "languages": ["english"],
+    "specialties": [
+      "anxiety",
+      "postpartum",
+      "pregnancy",
+      "infertility",
+      "menopause",
+      "life_transitions"
+    ],
+    "approach_tags": [],
+    "insurances": [
+      "aetna",
+      "unitedhealthcare",
+      "medicaid",
+      "sunshine_health",
+      "superior_healthplan"
+    ],
+    "timezone": "America/Chicago",
+    "years_experience": 23,
+    "bio": "Quinn is a licensed clinical social worker who supports women through anxiety, the postpartum transition and pregnancy. Clients describe sessions as calm, honest and judgment-free.",
+    "max_active_patients": 28,
+    "active_patients": 10,
+    "matches_last_7d": 1,
+    "accepting_new_patients": true,
+    "schedule": [
+      {
+        "day": 1,
+        "start": "17:00",
+        "end": "21:00"
+      },
+      {
+        "day": 2,
+        "start": "17:00",
+        "end": "21:00"
+      },
+      {
+        "day": 3,
+        "start": "17:00",
+        "end": "21:00"
+      },
+      {
+        "day": 4,
+        "start": "17:00",
+        "end": "21:00"
+      }
+    ]
+  },
+  {
+    "id": "clin_030",
+    "full_name": "Kendra Patel",
+    "pronouns": "she/her",
+    "gender": "female",
+    "credentials": "LPC",
+    "role": "therapist",
+    "appointment_types": ["therapy"],
+    "licensed_states": ["TX", "GA"],
+    "languages": ["english"],
+    "specialties": ["depression", "pregnancy", "parenting"],
+    "approach_tags": [],
+    "insurances": [],
+    "timezone": "America/Chicago",
+    "years_experience": 23,
+    "bio": "Kendra is a licensed professional counselor who supports women through depression, pregnancy and the pressures of parenting. Clients describe sessions as calm, honest and judgment-free.",
+    "max_active_patients": 28,
+    "active_patients": 14,
+    "matches_last_7d": 9,
+    "accepting_new_patients": true,
+    "schedule": [
+      {
+        "day": 1,
+        "start": "08:00",
+        "end": "12:00"
+      },
+      {
+        "day": 2,
+        "start": "08:00",
+        "end": "12:00"
+      },
+      {
+        "day": 3,
+        "start": "08:00",
+        "end": "12:00"
+      },
+      {
+        "day": 5,
+        "start": "08:00",
+        "end": "12:00"
+      }
+    ]
+  },
+  {
+    "id": "clin_031",
+    "full_name": "Nadia Osei",
+    "pronouns": "she/her",
+    "gender": "female",
+    "credentials": "LMFT",
+    "role": "therapist",
+    "appointment_types": ["therapy"],
+    "licensed_states": ["TX"],
+    "languages": ["english"],
+    "specialties": ["anxiety", "depression", "postpartum", "birth_trauma", "grief", "couples"],
+    "approach_tags": ["perinatal_certified", "trauma_informed"],
+    "insurances": ["aetna", "bcbs", "optum", "superior_healthplan"],
+    "timezone": "America/Chicago",
+    "years_experience": 6,
+    "bio": "Nadia is a licensed marriage & family therapist who supports women through anxiety, depression and the postpartum transition. Certified in perinatal mental health (PMH-C). Every plan is built together, at a pace that feels right.",
+    "max_active_patients": 27,
+    "active_patients": 20,
+    "matches_last_7d": 0,
+    "accepting_new_patients": true,
+    "schedule": [
+      {
+        "day": 1,
+        "start": "08:00",
+        "end": "17:00"
+      },
+      {
+        "day": 2,
+        "start": "12:00",
+        "end": "17:00"
+      },
+      {
+        "day": 3,
+        "start": "08:00",
+        "end": "12:00"
+      },
+      {
+        "day": 4,
+        "start": "08:00",
+        "end": "17:00"
+      },
+      {
+        "day": 5,
+        "start": "08:00",
+        "end": "12:00"
+      }
+    ]
+  },
+  {
+    "id": "clin_032",
+    "full_name": "Kendra Gutierrez",
+    "pronouns": "she/her",
+    "gender": "female",
+    "credentials": "LCSW",
+    "role": "therapist",
+    "appointment_types": ["therapy"],
+    "licensed_states": ["TX", "GA"],
+    "languages": ["english", "spanish"],
+    "specialties": ["anxiety", "pregnancy_loss", "parenting"],
+    "approach_tags": ["trauma_informed"],
+    "insurances": ["aetna", "bcbs", "cigna", "unitedhealthcare", "oscar", "caresource_georgia"],
+    "timezone": "America/Chicago",
+    "years_experience": 15,
+    "bio": "Kendra is a licensed clinical social worker who supports women through anxiety, pregnancy loss and the pressures of parenting. Clients describe sessions as calm, honest and judgment-free.",
+    "max_active_patients": 21,
+    "active_patients": 12,
+    "matches_last_7d": 1,
+    "accepting_new_patients": false,
+    "schedule": [
+      {
+        "day": 1,
+        "start": "17:00",
+        "end": "21:00"
+      },
+      {
+        "day": 2,
+        "start": "17:00",
+        "end": "21:00"
+      },
+      {
+        "day": 4,
+        "start": "17:00",
+        "end": "21:00"
+      }
+    ]
+  },
+  {
+    "id": "clin_033",
+    "full_name": "Daniel Jimenez",
+    "pronouns": "he/him",
+    "gender": "male",
+    "credentials": "PMHNP-BC",
+    "role": "prescriber",
+    "appointment_types": ["medication"],
+    "licensed_states": ["TX", "FL"],
+    "languages": ["english", "spanish"],
+    "specialties": ["anxiety", "depression", "pregnancy", "ocd", "adhd", "trauma"],
+    "approach_tags": ["trauma_informed", "lgbtq_affirming", "culturally_responsive"],
+    "insurances": [],
+    "timezone": "America/Chicago",
+    "years_experience": 3,
+    "bio": "Daniel is a psychiatric mental health nurse practitioner who supports women through anxiety, depression and pregnancy. The work blends evidence-based tools with genuine compassion.",
+    "max_active_patients": 80,
+    "active_patients": 63,
+    "matches_last_7d": 1,
+    "accepting_new_patients": true,
+    "schedule": [
+      {
+        "day": 1,
+        "start": "12:00",
+        "end": "21:00"
+      },
+      {
+        "day": 2,
+        "start": "12:00",
+        "end": "21:00"
+      },
+      {
+        "day": 3,
+        "start": "17:00",
+        "end": "21:00"
+      },
+      {
+        "day": 5,
+        "start": "17:00",
+        "end": "21:00"
+      }
+    ]
+  },
+  {
+    "id": "clin_034",
+    "full_name": "Brianna Torres",
+    "pronouns": "she/her",
+    "gender": "female",
+    "credentials": "MD",
+    "role": "prescriber",
+    "appointment_types": ["medication"],
+    "licensed_states": ["TX", "GA"],
+    "languages": ["english", "spanish"],
+    "specialties": ["anxiety", "depression", "postpartum"],
+    "approach_tags": ["trauma_informed", "lgbtq_affirming", "culturally_responsive"],
+    "insurances": ["aetna", "medicaid"],
+    "timezone": "America/Chicago",
+    "years_experience": 19,
+    "bio": "Brianna is a psychiatrist (MD) who supports women through anxiety, depression and the postpartum transition. Sessions are warm, collaborative and practical.",
+    "max_active_patients": 110,
+    "active_patients": 47,
+    "matches_last_7d": 6,
+    "accepting_new_patients": true,
+    "schedule": [
+      {
+        "day": 2,
+        "start": "09:00",
+        "end": "17:00"
+      },
+      {
+        "day": 3,
+        "start": "09:00",
+        "end": "17:00"
+      },
+      {
+        "day": 4,
+        "start": "09:00",
+        "end": "17:00"
+      },
+      {
+        "day": 5,
+        "start": "09:00",
+        "end": "17:00"
+      }
+    ]
+  },
+  {
+    "id": "clin_035",
+    "full_name": "Fatima Delaney",
+    "pronouns": "she/her",
+    "gender": "female",
+    "credentials": "LPC",
+    "role": "therapist",
+    "appointment_types": ["therapy"],
+    "licensed_states": ["FL"],
+    "languages": ["english"],
+    "specialties": ["anxiety", "depression", "pregnancy", "birth_trauma", "menopause", "grief"],
+    "approach_tags": [],
+    "insurances": ["aetna", "bcbs"],
+    "timezone": "America/New_York",
+    "years_experience": 19,
+    "bio": "Fatima is a licensed professional counselor who supports women through anxiety, depression and pregnancy. Expect a grounded, down-to-earth space to be fully yourself.",
+    "max_active_patients": 26,
+    "active_patients": 20,
+    "matches_last_7d": 6,
+    "accepting_new_patients": true,
+    "schedule": [
+      {
+        "day": 1,
+        "start": "09:00",
+        "end": "17:00"
+      },
+      {
+        "day": 2,
+        "start": "09:00",
+        "end": "17:00"
+      },
+      {
+        "day": 3,
+        "start": "09:00",
+        "end": "17:00"
+      },
+      {
+        "day": 5,
+        "start": "09:00",
+        "end": "17:00"
+      }
+    ]
+  },
+  {
+    "id": "clin_036",
+    "full_name": "Aisha Hayes",
+    "pronouns": "she/her",
+    "gender": "female",
+    "credentials": "PsyD",
+    "role": "therapist",
+    "appointment_types": ["therapy"],
+    "licensed_states": ["FL"],
+    "languages": ["english", "portuguese"],
+    "specialties": ["pregnancy", "adhd", "infertility"],
+    "approach_tags": ["perinatal_certified", "culturally_responsive"],
+    "insurances": ["bcbs", "optum", "ambetter", "medicare", "medicaid"],
+    "timezone": "America/New_York",
+    "years_experience": 16,
+    "bio": "Aisha is a doctor of psychology who supports women through pregnancy, ADHD and fertility challenges. Certified in perinatal mental health (PMH-C). Every plan is built together, at a pace that feels right.",
+    "max_active_patients": 20,
+    "active_patients": 13,
+    "matches_last_7d": 1,
+    "accepting_new_patients": true,
+    "schedule": [
+      {
+        "day": 1,
+        "start": "09:00",
+        "end": "17:00"
+      },
+      {
+        "day": 2,
+        "start": "09:00",
+        "end": "17:00"
+      },
+      {
+        "day": 4,
+        "start": "09:00",
+        "end": "17:00"
+      },
+      {
+        "day": 5,
+        "start": "09:00",
+        "end": "17:00"
+      }
+    ]
+  },
+  {
+    "id": "clin_037",
+    "full_name": "Naomi Escobar",
+    "pronouns": "she/her",
+    "gender": "female",
+    "credentials": "PsyD",
+    "role": "therapist",
+    "appointment_types": ["therapy"],
+    "licensed_states": ["FL"],
+    "languages": ["english", "spanish", "portuguese"],
+    "specialties": ["anxiety", "depression", "infertility", "life_transitions"],
+    "approach_tags": ["culturally_responsive"],
+    "insurances": ["cigna", "ambetter", "medicaid", "sunshine_health"],
+    "timezone": "America/New_York",
+    "years_experience": 7,
+    "bio": "Naomi is a doctor of psychology who supports women through anxiety, depression and fertility challenges. She focuses on small, steady steps that fit into real life.",
+    "max_active_patients": 19,
+    "active_patients": 16,
+    "matches_last_7d": 7,
+    "accepting_new_patients": true,
+    "schedule": [
+      {
+        "day": 2,
+        "start": "17:00",
+        "end": "21:00"
+      },
+      {
+        "day": 3,
+        "start": "17:00",
+        "end": "21:00"
+      },
+      {
+        "day": 4,
+        "start": "17:00",
+        "end": "21:00"
+      },
+      {
+        "day": 5,
+        "start": "17:00",
+        "end": "21:00"
+      }
+    ]
+  },
+  {
+    "id": "clin_038",
+    "full_name": "Sofia Harper",
+    "pronouns": "she/her",
+    "gender": "female",
+    "credentials": "PsyD",
+    "role": "therapist",
+    "appointment_types": ["therapy"],
+    "licensed_states": ["FL", "NC"],
+    "languages": ["english"],
+    "specialties": ["trauma", "menopause", "parenting"],
+    "approach_tags": ["trauma_informed", "culturally_responsive"],
+    "insurances": ["aetna", "cigna", "humana", "medicare"],
+    "timezone": "America/New_York",
+    "years_experience": 17,
+    "bio": "Sofia is a doctor of psychology who supports women through trauma, the menopause transition and the pressures of parenting. The work blends evidence-based tools with genuine compassion.",
+    "max_active_patients": 28,
+    "active_patients": 10,
+    "matches_last_7d": 6,
+    "accepting_new_patients": true,
+    "schedule": [
+      {
+        "day": 1,
+        "start": "12:00",
+        "end": "17:00"
+      },
+      {
+        "day": 2,
+        "start": "12:00",
+        "end": "17:00"
+      },
+      {
+        "day": 4,
+        "start": "12:00",
+        "end": "21:00"
+      },
+      {
+        "day": 5,
+        "start": "12:00",
+        "end": "21:00"
+      }
+    ]
+  },
+  {
+    "id": "clin_039",
+    "full_name": "Tamara Hughes",
+    "pronouns": "she/her",
+    "gender": "female",
+    "credentials": "LCSW",
+    "role": "therapist",
+    "appointment_types": ["therapy"],
+    "licensed_states": ["FL"],
+    "languages": ["english", "spanish", "haitian_creole"],
+    "specialties": ["anxiety", "depression", "parenting"],
+    "approach_tags": ["lgbtq_affirming"],
+    "insurances": ["bcbs", "unitedhealthcare", "medicare", "sunshine_health"],
+    "timezone": "America/New_York",
+    "years_experience": 10,
+    "bio": "Tamara is a licensed clinical social worker who supports women through anxiety, depression and the pressures of parenting. Every plan is built together, at a pace that feels right.",
+    "max_active_patients": 29,
+    "active_patients": 11,
+    "matches_last_7d": 3,
+    "accepting_new_patients": true,
+    "schedule": [
+      {
+        "day": 1,
+        "start": "17:00",
+        "end": "21:00"
+      },
+      {
+        "day": 2,
+        "start": "17:00",
+        "end": "21:00"
+      },
+      {
+        "day": 4,
+        "start": "17:00",
+        "end": "21:00"
+      },
+      {
+        "day": 5,
+        "start": "17:00",
+        "end": "21:00"
+      }
+    ]
+  },
+  {
+    "id": "clin_040",
+    "full_name": "Ximena Torres",
+    "pronouns": "she/her",
+    "gender": "female",
+    "credentials": "LCSW",
+    "role": "therapist",
+    "appointment_types": ["therapy"],
+    "licensed_states": ["FL"],
+    "languages": ["english", "spanish", "haitian_creole"],
+    "specialties": ["depression", "postpartum", "life_transitions"],
+    "approach_tags": ["trauma_informed", "culturally_responsive"],
+    "insurances": ["aetna", "optum", "humana", "medicare", "medicaid"],
+    "timezone": "America/New_York",
+    "years_experience": 6,
+    "bio": "Ximena is a licensed clinical social worker who supports women through depression, the postpartum transition and major life transitions. Every plan is built together, at a pace that feels right.",
+    "max_active_patients": 24,
+    "active_patients": 17,
+    "matches_last_7d": 6,
+    "accepting_new_patients": true,
+    "schedule": [
+      {
+        "day": 1,
+        "start": "09:00",
+        "end": "17:00"
+      },
+      {
+        "day": 4,
+        "start": "09:00",
+        "end": "17:00"
+      },
+      {
+        "day": 5,
+        "start": "09:00",
+        "end": "17:00"
+      },
+      {
+        "day": 6,
+        "start": "09:00",
+        "end": "13:00"
+      }
+    ]
+  },
+  {
+    "id": "clin_041",
+    "full_name": "Aisha Quinlan",
+    "pronouns": "she/her",
+    "gender": "female",
+    "credentials": "PsyD",
+    "role": "therapist",
+    "appointment_types": ["therapy"],
+    "licensed_states": ["FL", "NC"],
+    "languages": ["english"],
+    "specialties": [
+      "anxiety",
+      "pregnancy_loss",
+      "trauma",
+      "menopause",
+      "life_transitions",
+      "parenting"
+    ],
+    "approach_tags": [],
+    "insurances": ["aetna", "cigna", "unitedhealthcare", "humana", "medicare", "carolina_complete"],
+    "timezone": "America/New_York",
+    "years_experience": 3,
+    "bio": "Aisha is a doctor of psychology who supports women through anxiety, pregnancy loss and trauma. Expect a grounded, down-to-earth space to be fully yourself.",
+    "max_active_patients": 30,
+    "active_patients": 13,
+    "matches_last_7d": 0,
+    "accepting_new_patients": true,
+    "schedule": [
+      {
+        "day": 1,
+        "start": "08:00",
+        "end": "12:00"
+      },
+      {
+        "day": 3,
+        "start": "08:00",
+        "end": "12:00"
+      },
+      {
+        "day": 4,
+        "start": "08:00",
+        "end": "12:00"
+      },
+      {
+        "day": 5,
+        "start": "08:00",
+        "end": "12:00"
+      }
+    ]
+  },
+  {
+    "id": "clin_042",
+    "full_name": "Avery Sullivan",
+    "pronouns": "they/them",
+    "gender": "nonbinary",
+    "credentials": "LPC",
+    "role": "therapist",
+    "appointment_types": ["therapy"],
+    "licensed_states": ["FL", "GA"],
+    "languages": ["english"],
+    "specialties": ["anxiety", "postpartum", "pregnancy_loss", "trauma"],
+    "approach_tags": ["perinatal_certified", "trauma_informed", "culturally_responsive"],
+    "insurances": ["optum", "medicare"],
+    "timezone": "America/New_York",
+    "years_experience": 13,
+    "bio": "Avery is a licensed professional counselor who supports women through anxiety, the postpartum transition and pregnancy loss. Certified in perinatal mental health (PMH-C). The work blends evidence-based tools with genuine compassion.",
+    "max_active_patients": 28,
+    "active_patients": 18,
+    "matches_last_7d": 1,
+    "accepting_new_patients": false,
+    "schedule": [
+      {
+        "day": 2,
+        "start": "17:00",
+        "end": "21:00"
+      },
+      {
+        "day": 5,
+        "start": "17:00",
+        "end": "21:00"
+      }
+    ]
+  },
+  {
+    "id": "clin_043",
+    "full_name": "Rafael Ramirez",
+    "pronouns": "he/him",
+    "gender": "male",
+    "credentials": "PMHNP-BC",
+    "role": "prescriber",
+    "appointment_types": ["medication"],
+    "licensed_states": ["FL", "NC"],
+    "languages": ["english", "spanish", "portuguese"],
+    "specialties": ["postpartum", "pregnancy", "ocd", "trauma"],
+    "approach_tags": ["trauma_informed", "culturally_responsive"],
+    "insurances": ["bcbs", "cigna", "optum", "medicare"],
+    "timezone": "America/New_York",
+    "years_experience": 3,
+    "bio": "Rafael is a psychiatric mental health nurse practitioner who supports women through the postpartum transition, pregnancy and OCD. The work blends evidence-based tools with genuine compassion.",
+    "max_active_patients": 69,
+    "active_patients": 61,
+    "matches_last_7d": 7,
+    "accepting_new_patients": true,
+    "schedule": [
+      {
+        "day": 1,
+        "start": "09:00",
+        "end": "17:00"
+      },
+      {
+        "day": 2,
+        "start": "09:00",
+        "end": "17:00"
+      },
+      {
+        "day": 5,
+        "start": "09:00",
+        "end": "17:00"
+      }
+    ]
+  },
+  {
+    "id": "clin_044",
+    "full_name": "Sofia Patel",
+    "pronouns": "she/her",
+    "gender": "female",
+    "credentials": "MD",
+    "role": "prescriber",
+    "appointment_types": ["medication"],
+    "licensed_states": ["FL", "GA"],
+    "languages": ["english"],
+    "specialties": ["anxiety", "depression", "ocd", "menopause", "trauma"],
+    "approach_tags": ["trauma_informed"],
+    "insurances": ["aetna", "medicare", "sunshine_health"],
+    "timezone": "America/New_York",
+    "years_experience": 10,
+    "bio": "Sofia is a psychiatrist (MD) who supports women through anxiety, depression and OCD. The work blends evidence-based tools with genuine compassion.",
+    "max_active_patients": 67,
+    "active_patients": 50,
+    "matches_last_7d": 5,
+    "accepting_new_patients": true,
+    "schedule": [
+      {
+        "day": 1,
+        "start": "09:00",
+        "end": "17:00"
+      },
+      {
+        "day": 3,
+        "start": "09:00",
+        "end": "17:00"
+      },
+      {
+        "day": 4,
+        "start": "09:00",
+        "end": "17:00"
+      },
+      {
+        "day": 5,
+        "start": "09:00",
+        "end": "17:00"
+      },
+      {
+        "day": 6,
+        "start": "09:00",
+        "end": "13:00"
+      }
+    ]
+  },
+  {
+    "id": "clin_045",
+    "full_name": "Danielle Ortega",
+    "pronouns": "she/her",
+    "gender": "female",
+    "credentials": "PsyD",
+    "role": "therapist",
+    "appointment_types": ["therapy"],
+    "licensed_states": ["NJ", "NY"],
+    "languages": ["english", "spanish"],
+    "specialties": ["depression", "postpartum", "parenting", "couples"],
+    "approach_tags": ["culturally_responsive"],
+    "insurances": ["aetna", "cigna", "unitedhealthcare", "humana", "horizon_bcbs", "fidelis_care"],
+    "timezone": "America/New_York",
+    "years_experience": 16,
+    "bio": "Danielle is a doctor of psychology who supports women through depression, the postpartum transition and the pressures of parenting. The work blends evidence-based tools with genuine compassion.",
+    "max_active_patients": 18,
+    "active_patients": 11,
+    "matches_last_7d": 0,
+    "accepting_new_patients": true,
+    "schedule": [
+      {
+        "day": 1,
+        "start": "12:00",
+        "end": "17:00"
+      },
+      {
+        "day": 2,
+        "start": "12:00",
+        "end": "21:00"
+      },
+      {
+        "day": 3,
+        "start": "12:00",
+        "end": "21:00"
+      },
+      {
+        "day": 4,
+        "start": "17:00",
+        "end": "21:00"
+      },
+      {
+        "day": 5,
+        "start": "12:00",
+        "end": "17:00"
+      }
+    ]
+  },
+  {
+    "id": "clin_046",
+    "full_name": "Sage Lopez",
+    "pronouns": "they/them",
+    "gender": "nonbinary",
+    "credentials": "LCSW",
+    "role": "therapist",
+    "appointment_types": ["therapy"],
+    "licensed_states": ["NJ"],
+    "languages": ["english", "spanish"],
+    "specialties": ["anxiety", "pregnancy", "trauma", "life_transitions"],
+    "approach_tags": ["trauma_informed"],
+    "insurances": [
+      "aetna",
+      "bcbs",
+      "cigna",
+      "unitedhealthcare",
+      "optum",
+      "ambetter",
+      "medicare",
+      "tricare",
+      "horizon_bcbs"
+    ],
+    "timezone": "America/New_York",
+    "years_experience": 9,
+    "bio": "Sage is a licensed clinical social worker who supports women through anxiety, pregnancy and trauma. The work blends evidence-based tools with genuine compassion.",
+    "max_active_patients": 25,
+    "active_patients": 17,
+    "matches_last_7d": 8,
+    "accepting_new_patients": true,
+    "schedule": [
+      {
+        "day": 1,
+        "start": "17:00",
+        "end": "21:00"
+      },
+      {
+        "day": 2,
+        "start": "17:00",
+        "end": "21:00"
+      },
+      {
+        "day": 4,
+        "start": "17:00",
+        "end": "21:00"
+      }
+    ]
+  },
+  {
+    "id": "clin_047",
+    "full_name": "Lauren Osei",
+    "pronouns": "she/her",
+    "gender": "female",
+    "credentials": "LPC",
+    "role": "therapist",
+    "appointment_types": ["therapy"],
+    "licensed_states": ["NJ"],
+    "languages": ["english"],
+    "specialties": ["pregnancy_loss", "trauma", "grief"],
+    "approach_tags": [],
+    "insurances": ["cigna", "unitedhealthcare", "optum", "oscar", "medicare"],
+    "timezone": "America/New_York",
+    "years_experience": 3,
+    "bio": "Lauren is a licensed professional counselor who supports women through pregnancy loss, trauma and grief. Expect a grounded, down-to-earth space to be fully yourself.",
+    "max_active_patients": 30,
+    "active_patients": 27,
+    "matches_last_7d": 9,
+    "accepting_new_patients": true,
+    "schedule": [
+      {
+        "day": 1,
+        "start": "12:00",
+        "end": "21:00"
+      },
+      {
+        "day": 2,
+        "start": "12:00",
+        "end": "17:00"
+      },
+      {
+        "day": 4,
+        "start": "12:00",
+        "end": "21:00"
+      },
+      {
+        "day": 5,
+        "start": "12:00",
+        "end": "17:00"
+      }
+    ]
+  },
+  {
+    "id": "clin_048",
+    "full_name": "Yasmin Martinez",
+    "pronouns": "she/her",
+    "gender": "female",
+    "credentials": "PsyD",
+    "role": "therapist",
+    "appointment_types": ["therapy"],
+    "licensed_states": ["NJ", "PA"],
+    "languages": ["english", "spanish"],
+    "specialties": [
+      "anxiety",
+      "postpartum",
+      "pregnancy",
+      "infertility",
+      "trauma",
+      "life_transitions"
+    ],
+    "approach_tags": ["perinatal_certified", "trauma_informed"],
+    "insurances": ["cigna", "unitedhealthcare", "oscar", "medicaid"],
+    "timezone": "America/New_York",
+    "years_experience": 10,
+    "bio": "Yasmin is a doctor of psychology who supports women through anxiety, the postpartum transition and pregnancy. Certified in perinatal mental health (PMH-C). Every plan is built together, at a pace that feels right.",
+    "max_active_patients": 26,
+    "active_patients": 24,
+    "matches_last_7d": 8,
+    "accepting_new_patients": true,
+    "schedule": [
+      {
+        "day": 3,
+        "start": "17:00",
+        "end": "21:00"
+      },
+      {
+        "day": 5,
+        "start": "17:00",
+        "end": "21:00"
+      },
+      {
+        "day": 6,
+        "start": "09:00",
+        "end": "13:00"
+      }
+    ]
+  },
+  {
+    "id": "clin_049",
+    "full_name": "Tessa Bennett",
+    "pronouns": "she/her",
+    "gender": "female",
+    "credentials": "LCSW",
+    "role": "therapist",
+    "appointment_types": ["therapy"],
+    "licensed_states": ["NJ", "PA"],
+    "languages": ["english"],
+    "specialties": ["postpartum", "trauma", "adhd"],
+    "approach_tags": [],
+    "insurances": ["bcbs", "keystone_first"],
+    "timezone": "America/New_York",
+    "years_experience": 3,
+    "bio": "Tessa is a licensed clinical social worker who supports women through the postpartum transition, trauma and ADHD. Sessions are warm, collaborative and practical.",
+    "max_active_patients": 30,
+    "active_patients": 22,
+    "matches_last_7d": 2,
+    "accepting_new_patients": true,
+    "schedule": [
+      {
+        "day": 1,
+        "start": "08:00",
+        "end": "12:00"
+      },
+      {
+        "day": 2,
+        "start": "08:00",
+        "end": "12:00"
+      },
+      {
+        "day": 2,
+        "start": "17:00",
+        "end": "21:00"
+      },
+      {
+        "day": 3,
+        "start": "08:00",
+        "end": "12:00"
+      },
+      {
+        "day": 3,
+        "start": "17:00",
+        "end": "21:00"
+      },
+      {
+        "day": 4,
+        "start": "08:00",
+        "end": "12:00"
+      },
+      {
+        "day": 5,
+        "start": "08:00",
+        "end": "12:00"
+      }
+    ]
+  },
+  {
+    "id": "clin_050",
+    "full_name": "Jade Torres",
+    "pronouns": "she/her",
+    "gender": "female",
+    "credentials": "PMHNP-BC",
+    "role": "prescriber",
+    "appointment_types": ["medication"],
+    "licensed_states": ["NJ", "PA"],
+    "languages": ["english", "spanish", "portuguese"],
+    "specialties": ["anxiety", "depression", "postpartum", "pregnancy", "ocd"],
+    "approach_tags": [
+      "perinatal_certified",
+      "trauma_informed",
+      "lgbtq_affirming",
+      "culturally_responsive"
+    ],
+    "insurances": ["aetna", "bcbs", "unitedhealthcare", "optum", "oscar", "medicare", "medicaid"],
+    "timezone": "America/New_York",
+    "years_experience": 24,
+    "bio": "Jade is a psychiatric mental health nurse practitioner who supports women through anxiety, depression and the postpartum transition. Certified in perinatal mental health (PMH-C). Every plan is built together, at a pace that feels right.",
+    "max_active_patients": 67,
+    "active_patients": 29,
+    "matches_last_7d": 2,
+    "accepting_new_patients": true,
+    "schedule": [
+      {
+        "day": 2,
+        "start": "12:00",
+        "end": "17:00"
+      },
+      {
+        "day": 3,
+        "start": "12:00",
+        "end": "17:00"
+      },
+      {
+        "day": 5,
+        "start": "12:00",
+        "end": "17:00"
+      }
+    ]
+  },
+  {
+    "id": "clin_051",
+    "full_name": "Olivia Brooks",
+    "pronouns": "she/her",
+    "gender": "female",
+    "credentials": "PMHNP-BC",
+    "role": "prescriber",
+    "appointment_types": ["medication"],
+    "licensed_states": ["NJ"],
+    "languages": ["english"],
+    "specialties": ["anxiety", "adhd", "trauma"],
+    "approach_tags": ["lgbtq_affirming"],
+    "insurances": [
+      "aetna",
+      "bcbs",
+      "cigna",
+      "unitedhealthcare",
+      "humana",
+      "medicare",
+      "medicaid",
+      "horizon_bcbs"
+    ],
+    "timezone": "America/New_York",
+    "years_experience": 3,
+    "bio": "Olivia is a psychiatric mental health nurse practitioner who supports women through anxiety, ADHD and trauma. The work blends evidence-based tools with genuine compassion.",
+    "max_active_patients": 85,
+    "active_patients": 57,
+    "matches_last_7d": 2,
+    "accepting_new_patients": true,
+    "schedule": [
+      {
+        "day": 1,
+        "start": "12:00",
+        "end": "17:00"
+      },
+      {
+        "day": 2,
+        "start": "12:00",
+        "end": "17:00"
+      },
+      {
+        "day": 3,
+        "start": "12:00",
+        "end": "17:00"
+      },
+      {
+        "day": 4,
+        "start": "12:00",
+        "end": "17:00"
+      },
+      {
+        "day": 6,
+        "start": "09:00",
+        "end": "13:00"
+      }
+    ]
+  },
+  {
+    "id": "clin_052",
+    "full_name": "Thomas Reed",
+    "pronouns": "he/him",
+    "gender": "male",
+    "credentials": "LCSW",
+    "role": "therapist",
+    "appointment_types": ["therapy"],
+    "licensed_states": ["IL"],
+    "languages": ["english"],
+    "specialties": ["anxiety", "depression", "pregnancy"],
+    "approach_tags": [],
+    "insurances": ["aetna", "bcbs", "cigna", "unitedhealthcare", "medicaid", "meridian"],
+    "timezone": "America/Chicago",
+    "years_experience": 22,
+    "bio": "Thomas is a licensed clinical social worker who supports women through anxiety, depression and pregnancy. Sessions are warm, collaborative and practical.",
+    "max_active_patients": 21,
+    "active_patients": 18,
+    "matches_last_7d": 7,
+    "accepting_new_patients": false,
+    "schedule": [
+      {
+        "day": 4,
+        "start": "12:00",
+        "end": "17:00"
+      },
+      {
+        "day": 5,
+        "start": "12:00",
+        "end": "17:00"
+      },
+      {
+        "day": 6,
+        "start": "09:00",
+        "end": "13:00"
+      }
+    ]
+  },
+  {
+    "id": "clin_053",
+    "full_name": "Nicole Sullivan",
+    "pronouns": "she/her",
+    "gender": "female",
+    "credentials": "LMFT",
+    "role": "therapist",
+    "appointment_types": ["therapy"],
+    "licensed_states": ["IL"],
+    "languages": ["english"],
+    "specialties": ["anxiety", "infertility", "trauma", "life_transitions", "parenting", "couples"],
+    "approach_tags": ["trauma_informed", "lgbtq_affirming"],
+    "insurances": ["bcbs", "ambetter", "medicare", "meridian"],
+    "timezone": "America/Chicago",
+    "years_experience": 17,
+    "bio": "Nicole is a licensed marriage & family therapist who supports women through anxiety, fertility challenges and trauma. Expect a grounded, down-to-earth space to be fully yourself.",
+    "max_active_patients": 27,
+    "active_patients": 27,
+    "matches_last_7d": 5,
+    "accepting_new_patients": false,
+    "schedule": [
+      {
+        "day": 1,
+        "start": "17:00",
+        "end": "21:00"
+      },
+      {
+        "day": 3,
+        "start": "17:00",
+        "end": "21:00"
+      },
+      {
+        "day": 4,
+        "start": "17:00",
+        "end": "21:00"
+      },
+      {
+        "day": 5,
+        "start": "17:00",
+        "end": "21:00"
+      }
+    ]
+  },
+  {
+    "id": "clin_054",
+    "full_name": "Nadia Adams",
+    "pronouns": "she/her",
+    "gender": "female",
+    "credentials": "LCSW",
+    "role": "therapist",
+    "appointment_types": ["therapy"],
+    "licensed_states": ["IL"],
+    "languages": ["english", "spanish"],
+    "specialties": ["depression", "postpartum", "pregnancy", "pregnancy_loss", "life_transitions"],
+    "approach_tags": ["perinatal_certified", "lgbtq_affirming", "culturally_responsive"],
+    "insurances": ["aetna", "optum", "oscar", "medicare", "medicaid"],
+    "timezone": "America/Chicago",
+    "years_experience": 19,
+    "bio": "Nadia is a licensed clinical social worker who supports women through depression, the postpartum transition and pregnancy. Certified in perinatal mental health (PMH-C). Clients describe sessions as calm, honest and judgment-free.",
+    "max_active_patients": 30,
+    "active_patients": 23,
+    "matches_last_7d": 5,
+    "accepting_new_patients": true,
+    "schedule": [
+      {
+        "day": 1,
+        "start": "09:00",
+        "end": "17:00"
+      },
+      {
+        "day": 2,
+        "start": "09:00",
+        "end": "17:00"
+      },
+      {
+        "day": 3,
+        "start": "09:00",
+        "end": "17:00"
+      },
+      {
+        "day": 4,
+        "start": "09:00",
+        "end": "17:00"
+      }
+    ]
+  },
+  {
+    "id": "clin_055",
+    "full_name": "Ingrid Mitchell",
+    "pronouns": "she/her",
+    "gender": "female",
+    "credentials": "LCSW",
+    "role": "therapist",
+    "appointment_types": ["therapy"],
+    "licensed_states": ["IL"],
+    "languages": ["english"],
+    "specialties": ["anxiety", "postpartum", "pregnancy", "pregnancy_loss", "ocd", "grief"],
+    "approach_tags": ["perinatal_certified", "trauma_informed", "culturally_responsive"],
+    "insurances": [
+      "bcbs",
+      "cigna",
+      "unitedhealthcare",
+      "ambetter",
+      "medicare",
+      "tricare",
+      "meridian"
+    ],
+    "timezone": "America/Chicago",
+    "years_experience": 3,
+    "bio": "Ingrid is a licensed clinical social worker who supports women through anxiety, the postpartum transition and pregnancy. Certified in perinatal mental health (PMH-C). Every plan is built together, at a pace that feels right.",
+    "max_active_patients": 20,
+    "active_patients": 13,
+    "matches_last_7d": 9,
+    "accepting_new_patients": true,
+    "schedule": [
+      {
+        "day": 2,
+        "start": "17:00",
+        "end": "21:00"
+      },
+      {
+        "day": 3,
+        "start": "17:00",
+        "end": "21:00"
+      },
+      {
+        "day": 4,
+        "start": "17:00",
+        "end": "21:00"
+      },
+      {
+        "day": 5,
+        "start": "17:00",
+        "end": "21:00"
+      }
+    ]
+  },
+  {
+    "id": "clin_056",
+    "full_name": "Jasmine Adams",
+    "pronouns": "she/her",
+    "gender": "female",
+    "credentials": "LPC",
+    "role": "therapist",
+    "appointment_types": ["therapy"],
+    "licensed_states": ["IL"],
+    "languages": ["english"],
+    "specialties": ["depression", "postpartum", "pregnancy", "birth_trauma", "grief"],
+    "approach_tags": ["trauma_informed", "culturally_responsive"],
+    "insurances": ["aetna", "bcbs", "unitedhealthcare"],
+    "timezone": "America/Chicago",
+    "years_experience": 5,
+    "bio": "Jasmine is a licensed professional counselor who supports women through depression, the postpartum transition and pregnancy. The work blends evidence-based tools with genuine compassion.",
+    "max_active_patients": 21,
+    "active_patients": 12,
+    "matches_last_7d": 2,
+    "accepting_new_patients": true,
+    "schedule": [
+      {
+        "day": 1,
+        "start": "09:00",
+        "end": "17:00"
+      },
+      {
+        "day": 3,
+        "start": "09:00",
+        "end": "17:00"
+      },
+      {
+        "day": 4,
+        "start": "09:00",
+        "end": "17:00"
+      },
+      {
+        "day": 5,
+        "start": "09:00",
+        "end": "17:00"
+      }
+    ]
+  },
+  {
+    "id": "clin_057",
+    "full_name": "Andre Patel",
+    "pronouns": "he/him",
+    "gender": "male",
+    "credentials": "PMHNP-BC",
+    "role": "prescriber",
+    "appointment_types": ["medication"],
+    "licensed_states": ["IL", "PA"],
+    "languages": ["english"],
+    "specialties": ["anxiety", "depression", "postpartum", "adhd", "trauma"],
+    "approach_tags": ["culturally_responsive"],
+    "insurances": ["bcbs", "unitedhealthcare", "optum", "ambetter"],
+    "timezone": "America/Chicago",
+    "years_experience": 10,
+    "bio": "Andre is a psychiatric mental health nurse practitioner who supports women through anxiety, depression and the postpartum transition. The work blends evidence-based tools with genuine compassion.",
+    "max_active_patients": 75,
+    "active_patients": 31,
+    "matches_last_7d": 5,
+    "accepting_new_patients": true,
+    "schedule": [
+      {
+        "day": 1,
+        "start": "09:00",
+        "end": "17:00"
+      },
+      {
+        "day": 2,
+        "start": "09:00",
+        "end": "17:00"
+      },
+      {
+        "day": 4,
+        "start": "09:00",
+        "end": "17:00"
+      }
+    ]
+  },
+  {
+    "id": "clin_058",
+    "full_name": "Rosa Carter",
+    "pronouns": "she/her",
+    "gender": "female",
+    "credentials": "LCSW",
+    "role": "therapist",
+    "appointment_types": ["therapy"],
+    "licensed_states": ["PA"],
+    "languages": ["english"],
+    "specialties": ["depression", "couples", "adhd"],
+    "approach_tags": ["culturally_responsive"],
+    "insurances": [],
+    "timezone": "America/New_York",
+    "years_experience": 24,
+    "bio": "Rosa is a licensed clinical social worker who supports women through depression, relationship challenges and ADHD. The work blends evidence-based tools with genuine compassion.",
+    "max_active_patients": 22,
+    "active_patients": 15,
+    "matches_last_7d": 6,
+    "accepting_new_patients": true,
+    "schedule": [
+      {
+        "day": 1,
+        "start": "17:00",
+        "end": "21:00"
+      },
+      {
+        "day": 2,
+        "start": "12:00",
+        "end": "21:00"
+      },
+      {
+        "day": 3,
+        "start": "12:00",
+        "end": "21:00"
+      },
+      {
+        "day": 4,
+        "start": "12:00",
+        "end": "21:00"
+      },
+      {
+        "day": 5,
+        "start": "12:00",
+        "end": "17:00"
+      }
+    ]
+  },
+  {
+    "id": "clin_059",
+    "full_name": "Naomi Kim",
+    "pronouns": "she/her",
+    "gender": "female",
+    "credentials": "LCSW",
+    "role": "therapist",
+    "appointment_types": ["therapy"],
+    "licensed_states": ["PA"],
+    "languages": ["english"],
+    "specialties": ["grief", "pregnancy_loss", "postpartum"],
+    "approach_tags": ["perinatal_certified", "lgbtq_affirming"],
+    "insurances": ["bcbs", "cigna", "unitedhealthcare", "optum", "ambetter", "keystone_first"],
+    "timezone": "America/New_York",
+    "years_experience": 18,
+    "bio": "Naomi is a licensed clinical social worker who supports women through grief, pregnancy loss and the postpartum transition. Certified in perinatal mental health (PMH-C). Clients describe sessions as calm, honest and judgment-free.",
+    "max_active_patients": 22,
+    "active_patients": 12,
+    "matches_last_7d": 7,
+    "accepting_new_patients": false,
+    "schedule": [
+      {
+        "day": 2,
+        "start": "09:00",
+        "end": "17:00"
+      },
+      {
+        "day": 3,
+        "start": "09:00",
+        "end": "17:00"
+      },
+      {
+        "day": 4,
+        "start": "09:00",
+        "end": "17:00"
+      },
+      {
+        "day": 5,
+        "start": "09:00",
+        "end": "17:00"
+      }
+    ]
+  },
+  {
+    "id": "clin_060",
+    "full_name": "Adriana Lindqvist",
+    "pronouns": "she/her",
+    "gender": "female",
+    "credentials": "LMFT",
+    "role": "therapist",
+    "appointment_types": ["therapy"],
+    "licensed_states": ["PA"],
+    "languages": ["english"],
+    "specialties": ["anxiety", "depression", "postpartum", "pregnancy", "parenting"],
+    "approach_tags": ["lgbtq_affirming", "culturally_responsive"],
+    "insurances": ["aetna", "bcbs", "cigna", "unitedhealthcare", "optum", "medicare", "medicaid"],
+    "timezone": "America/New_York",
+    "years_experience": 16,
+    "bio": "Adriana is a licensed marriage & family therapist who supports women through anxiety, depression and the postpartum transition. Every plan is built together, at a pace that feels right.",
+    "max_active_patients": 20,
+    "active_patients": 12,
+    "matches_last_7d": 0,
+    "accepting_new_patients": true,
+    "schedule": [
+      {
+        "day": 1,
+        "start": "09:00",
+        "end": "17:00"
+      },
+      {
+        "day": 4,
+        "start": "09:00",
+        "end": "17:00"
+      },
+      {
+        "day": 5,
+        "start": "09:00",
+        "end": "17:00"
+      },
+      {
+        "day": 6,
+        "start": "09:00",
+        "end": "13:00"
+      }
+    ]
+  },
+  {
+    "id": "clin_061",
+    "full_name": "Ximena Greene",
+    "pronouns": "she/her",
+    "gender": "female",
+    "credentials": "LMFT",
+    "role": "therapist",
+    "appointment_types": ["therapy"],
+    "licensed_states": ["PA"],
+    "languages": ["english"],
+    "specialties": ["anxiety", "depression", "postpartum", "life_transitions"],
+    "approach_tags": [],
+    "insurances": ["bcbs", "humana", "keystone_first"],
+    "timezone": "America/New_York",
+    "years_experience": 9,
+    "bio": "Ximena is a licensed marriage & family therapist who supports women through anxiety, depression and the postpartum transition. The work blends evidence-based tools with genuine compassion.",
+    "max_active_patients": 23,
+    "active_patients": 19,
+    "matches_last_7d": 4,
+    "accepting_new_patients": true,
+    "schedule": [
+      {
+        "day": 3,
+        "start": "17:00",
+        "end": "21:00"
+      },
+      {
+        "day": 4,
+        "start": "17:00",
+        "end": "21:00"
+      },
+      {
+        "day": 5,
+        "start": "17:00",
+        "end": "21:00"
+      }
+    ]
+  },
+  {
+    "id": "clin_062",
+    "full_name": "Jordan Young",
+    "pronouns": "they/them",
+    "gender": "nonbinary",
+    "credentials": "PsyD",
+    "role": "therapist",
+    "appointment_types": ["therapy"],
+    "licensed_states": ["PA", "NY"],
+    "languages": ["english"],
+    "specialties": [
+      "anxiety",
+      "postpartum",
+      "pregnancy",
+      "infertility",
+      "pregnancy_loss",
+      "trauma"
+    ],
+    "approach_tags": [
+      "perinatal_certified",
+      "trauma_informed",
+      "lgbtq_affirming",
+      "culturally_responsive"
+    ],
+    "insurances": ["aetna", "humana", "fidelis_care", "keystone_first"],
+    "timezone": "America/New_York",
+    "years_experience": 19,
+    "bio": "Jordan is a doctor of psychology who supports women through anxiety, the postpartum transition and pregnancy. Certified in perinatal mental health (PMH-C). Clients describe sessions as calm, honest and judgment-free.",
+    "max_active_patients": 29,
+    "active_patients": 17,
+    "matches_last_7d": 0,
+    "accepting_new_patients": true,
+    "schedule": [
+      {
+        "day": 3,
+        "start": "12:00",
+        "end": "17:00"
+      },
+      {
+        "day": 4,
+        "start": "12:00",
+        "end": "17:00"
+      },
+      {
+        "day": 6,
+        "start": "09:00",
+        "end": "13:00"
+      }
+    ]
+  },
+  {
+    "id": "clin_063",
+    "full_name": "Beatriz Carter",
+    "pronouns": "she/her",
+    "gender": "female",
+    "credentials": "PMHNP-BC",
+    "role": "prescriber",
+    "appointment_types": ["medication"],
+    "licensed_states": ["PA", "NJ"],
+    "languages": ["english"],
+    "specialties": ["anxiety", "postpartum", "pregnancy", "ocd", "adhd"],
+    "approach_tags": ["trauma_informed"],
+    "insurances": ["bcbs", "unitedhealthcare", "optum", "humana", "ambetter", "medicare"],
+    "timezone": "America/New_York",
+    "years_experience": 5,
+    "bio": "Beatriz is a psychiatric mental health nurse practitioner who supports women through anxiety, the postpartum transition and pregnancy. Clients describe sessions as calm, honest and judgment-free.",
+    "max_active_patients": 108,
+    "active_patients": 44,
+    "matches_last_7d": 7,
+    "accepting_new_patients": true,
+    "schedule": [
+      {
+        "day": 1,
+        "start": "08:00",
+        "end": "12:00"
+      },
+      {
+        "day": 2,
+        "start": "08:00",
+        "end": "12:00"
+      },
+      {
+        "day": 2,
+        "start": "17:00",
+        "end": "21:00"
+      },
+      {
+        "day": 3,
+        "start": "08:00",
+        "end": "12:00"
+      },
+      {
+        "day": 4,
+        "start": "08:00",
+        "end": "12:00"
+      },
+      {
+        "day": 4,
+        "start": "17:00",
+        "end": "21:00"
+      },
+      {
+        "day": 5,
+        "start": "08:00",
+        "end": "12:00"
+      },
+      {
+        "day": 6,
+        "start": "09:00",
+        "end": "13:00"
+      }
+    ]
+  },
+  {
+    "id": "clin_064",
+    "full_name": "Gabriela Shah",
+    "pronouns": "she/her",
+    "gender": "female",
+    "credentials": "LMFT",
+    "role": "therapist",
+    "appointment_types": ["therapy"],
+    "licensed_states": ["GA", "FL"],
+    "languages": ["english"],
+    "specialties": [
+      "depression",
+      "postpartum",
+      "infertility",
+      "birth_trauma",
+      "trauma",
+      "life_transitions"
+    ],
+    "approach_tags": ["trauma_informed"],
+    "insurances": ["sunshine_health", "caresource_georgia"],
+    "timezone": "America/New_York",
+    "years_experience": 5,
+    "bio": "Gabriela is a licensed marriage & family therapist who supports women through depression, the postpartum transition and fertility challenges. The work blends evidence-based tools with genuine compassion.",
+    "max_active_patients": 23,
+    "active_patients": 16,
+    "matches_last_7d": 3,
+    "accepting_new_patients": true,
+    "schedule": [
+      {
+        "day": 1,
+        "start": "17:00",
+        "end": "21:00"
+      },
+      {
+        "day": 3,
+        "start": "17:00",
+        "end": "21:00"
+      },
+      {
+        "day": 4,
+        "start": "17:00",
+        "end": "21:00"
+      },
+      {
+        "day": 5,
+        "start": "17:00",
+        "end": "21:00"
+      }
+    ]
+  },
+  {
+    "id": "clin_065",
+    "full_name": "Talia Whitfield",
+    "pronouns": "she/her",
+    "gender": "female",
+    "credentials": "LMFT",
+    "role": "therapist",
+    "appointment_types": ["therapy"],
+    "licensed_states": ["GA", "NC"],
+    "languages": ["english"],
+    "specialties": ["anxiety", "depression", "infertility", "menopause", "adhd"],
+    "approach_tags": [],
+    "insurances": ["bcbs", "optum", "medicare", "caresource_georgia"],
+    "timezone": "America/New_York",
+    "years_experience": 12,
+    "bio": "Talia is a licensed marriage & family therapist who supports women through anxiety, depression and fertility challenges. Every plan is built together, at a pace that feels right.",
+    "max_active_patients": 25,
+    "active_patients": 14,
+    "matches_last_7d": 4,
+    "accepting_new_patients": true,
+    "schedule": [
+      {
+        "day": 1,
+        "start": "09:00",
+        "end": "17:00"
+      },
+      {
+        "day": 3,
+        "start": "09:00",
+        "end": "17:00"
+      },
+      {
+        "day": 5,
+        "start": "09:00",
+        "end": "17:00"
+      },
+      {
+        "day": 6,
+        "start": "09:00",
+        "end": "13:00"
+      }
+    ]
+  },
+  {
+    "id": "clin_066",
+    "full_name": "Esther Herrera",
+    "pronouns": "she/her",
+    "gender": "female",
+    "credentials": "PsyD",
+    "role": "therapist",
+    "appointment_types": ["therapy"],
+    "licensed_states": ["GA"],
+    "languages": ["english", "spanish"],
+    "specialties": ["anxiety", "depression", "postpartum", "infertility", "grief"],
+    "approach_tags": ["perinatal_certified", "culturally_responsive"],
+    "insurances": ["bcbs", "unitedhealthcare", "medicare", "medicaid"],
+    "timezone": "America/New_York",
+    "years_experience": 23,
+    "bio": "Esther is a doctor of psychology who supports women through anxiety, depression and the postpartum transition. Certified in perinatal mental health (PMH-C). Every plan is built together, at a pace that feels right.",
+    "max_active_patients": 18,
+    "active_patients": 12,
+    "matches_last_7d": 4,
+    "accepting_new_patients": true,
+    "schedule": [
+      {
+        "day": 2,
+        "start": "08:00",
+        "end": "12:00"
+      },
+      {
+        "day": 3,
+        "start": "08:00",
+        "end": "12:00"
+      },
+      {
+        "day": 5,
+        "start": "08:00",
+        "end": "12:00"
+      },
+      {
+        "day": 6,
+        "start": "09:00",
+        "end": "13:00"
+      }
+    ]
+  },
+  {
+    "id": "clin_067",
+    "full_name": "Jordan Mensah",
+    "pronouns": "they/them",
+    "gender": "nonbinary",
+    "credentials": "PsyD",
+    "role": "therapist",
+    "appointment_types": ["therapy"],
+    "licensed_states": ["GA"],
+    "languages": ["english"],
+    "specialties": [
+      "depression",
+      "infertility",
+      "pregnancy_loss",
+      "birth_trauma",
+      "trauma",
+      "life_transitions"
+    ],
+    "approach_tags": ["trauma_informed"],
+    "insurances": ["bcbs", "optum", "oscar", "medicare"],
+    "timezone": "America/New_York",
+    "years_experience": 8,
+    "bio": "Jordan is a doctor of psychology who supports women through depression, fertility challenges and pregnancy loss. Every plan is built together, at a pace that feels right.",
+    "max_active_patients": 28,
+    "active_patients": 17,
+    "matches_last_7d": 3,
+    "accepting_new_patients": true,
+    "schedule": [
+      {
+        "day": 1,
+        "start": "09:00",
+        "end": "17:00"
+      },
+      {
+        "day": 2,
+        "start": "09:00",
+        "end": "17:00"
+      },
+      {
+        "day": 3,
+        "start": "09:00",
+        "end": "17:00"
+      },
+      {
+        "day": 4,
+        "start": "12:00",
+        "end": "17:00"
+      },
+      {
+        "day": 5,
+        "start": "09:00",
+        "end": "17:00"
+      },
+      {
+        "day": 6,
+        "start": "09:00",
+        "end": "13:00"
+      }
+    ]
+  },
+  {
+    "id": "clin_068",
+    "full_name": "Danielle Lawson",
+    "pronouns": "she/her",
+    "gender": "female",
+    "credentials": "MD",
+    "role": "prescriber",
+    "appointment_types": ["medication"],
+    "licensed_states": ["GA"],
+    "languages": ["english"],
+    "specialties": ["anxiety", "depression", "postpartum", "pregnancy", "ocd"],
+    "approach_tags": ["culturally_responsive"],
+    "insurances": ["aetna", "cigna", "unitedhealthcare", "oscar", "caresource_georgia"],
+    "timezone": "America/New_York",
+    "years_experience": 24,
+    "bio": "Danielle is a psychiatrist (MD) who supports women through anxiety, depression and the postpartum transition. She focuses on small, steady steps that fit into real life.",
+    "max_active_patients": 73,
+    "active_patients": 51,
+    "matches_last_7d": 0,
+    "accepting_new_patients": true,
+    "schedule": [
+      {
+        "day": 1,
+        "start": "12:00",
+        "end": "21:00"
+      },
+      {
+        "day": 2,
+        "start": "12:00",
+        "end": "21:00"
+      },
+      {
+        "day": 3,
+        "start": "12:00",
+        "end": "21:00"
+      },
+      {
+        "day": 4,
+        "start": "12:00",
+        "end": "21:00"
+      },
+      {
+        "day": 6,
+        "start": "09:00",
+        "end": "13:00"
+      }
+    ]
+  },
+  {
+    "id": "clin_069",
+    "full_name": "Alicia Ellis",
+    "pronouns": "she/her",
+    "gender": "female",
+    "credentials": "LPC",
+    "role": "therapist",
+    "appointment_types": ["therapy"],
+    "licensed_states": ["NC"],
+    "languages": ["english"],
+    "specialties": ["anxiety", "postpartum", "trauma"],
+    "approach_tags": ["trauma_informed", "culturally_responsive"],
+    "insurances": ["aetna", "bcbs", "cigna", "unitedhealthcare", "humana", "carolina_complete"],
+    "timezone": "America/New_York",
+    "years_experience": 14,
+    "bio": "Alicia is a licensed professional counselor who supports women through anxiety, the postpartum transition and trauma. The work blends evidence-based tools with genuine compassion.",
+    "max_active_patients": 19,
+    "active_patients": 14,
+    "matches_last_7d": 5,
+    "accepting_new_patients": true,
+    "schedule": [
+      {
+        "day": 1,
+        "start": "17:00",
+        "end": "21:00"
+      },
+      {
+        "day": 5,
+        "start": "17:00",
+        "end": "21:00"
+      }
+    ]
+  },
+  {
+    "id": "clin_070",
+    "full_name": "Maya Coleman",
+    "pronouns": "she/her",
+    "gender": "female",
+    "credentials": "LCSW",
+    "role": "therapist",
+    "appointment_types": ["therapy"],
+    "licensed_states": ["NC"],
+    "languages": ["english", "spanish"],
+    "specialties": ["anxiety", "pregnancy", "infertility", "pregnancy_loss"],
+    "approach_tags": ["perinatal_certified"],
+    "insurances": ["aetna", "carolina_complete"],
+    "timezone": "America/New_York",
+    "years_experience": 17,
+    "bio": "Maya is a licensed clinical social worker who supports women through anxiety, pregnancy and fertility challenges. Certified in perinatal mental health (PMH-C). Every plan is built together, at a pace that feels right.",
+    "max_active_patients": 26,
+    "active_patients": 23,
+    "matches_last_7d": 0,
+    "accepting_new_patients": true,
+    "schedule": [
+      {
+        "day": 1,
+        "start": "17:00",
+        "end": "21:00"
+      },
+      {
+        "day": 2,
+        "start": "09:00",
+        "end": "17:00"
+      },
+      {
+        "day": 3,
+        "start": "09:00",
+        "end": "17:00"
+      },
+      {
+        "day": 4,
+        "start": "09:00",
+        "end": "17:00"
+      },
+      {
+        "day": 5,
+        "start": "09:00",
+        "end": "17:00"
+      },
+      {
+        "day": 6,
+        "start": "09:00",
+        "end": "13:00"
+      }
+    ]
+  },
+  {
+    "id": "clin_071",
+    "full_name": "Erin Hughes",
+    "pronouns": "she/her",
+    "gender": "female",
+    "credentials": "LMFT",
+    "role": "therapist",
+    "appointment_types": ["therapy"],
+    "licensed_states": ["NC"],
+    "languages": ["english"],
+    "specialties": ["anxiety", "trauma", "menopause", "couples"],
+    "approach_tags": ["trauma_informed", "culturally_responsive"],
+    "insurances": ["bcbs", "cigna", "ambetter", "medicaid"],
+    "timezone": "America/New_York",
+    "years_experience": 4,
+    "bio": "Erin is a licensed marriage & family therapist who supports women through anxiety, trauma and the menopause transition. Sessions are warm, collaborative and practical.",
+    "max_active_patients": 30,
+    "active_patients": 28,
+    "matches_last_7d": 7,
+    "accepting_new_patients": true,
+    "schedule": [
+      {
+        "day": 1,
+        "start": "08:00",
+        "end": "12:00"
+      },
+      {
+        "day": 1,
+        "start": "17:00",
+        "end": "21:00"
+      },
+      {
+        "day": 2,
+        "start": "08:00",
+        "end": "12:00"
+      },
+      {
+        "day": 2,
+        "start": "17:00",
+        "end": "21:00"
+      },
+      {
+        "day": 3,
+        "start": "08:00",
+        "end": "12:00"
+      },
+      {
+        "day": 3,
+        "start": "17:00",
+        "end": "21:00"
+      },
+      {
+        "day": 5,
+        "start": "17:00",
+        "end": "21:00"
+      },
+      {
+        "day": 6,
+        "start": "09:00",
+        "end": "13:00"
+      }
+    ]
+  },
+  {
+    "id": "clin_072",
+    "full_name": "Lauren Bennett",
+    "pronouns": "she/her",
+    "gender": "female",
+    "credentials": "LCSW",
+    "role": "therapist",
+    "appointment_types": ["therapy"],
+    "licensed_states": ["NC"],
+    "languages": ["english"],
+    "specialties": ["anxiety", "postpartum", "trauma", "grief", "life_transitions", "parenting"],
+    "approach_tags": ["trauma_informed"],
+    "insurances": ["aetna", "cigna"],
+    "timezone": "America/New_York",
+    "years_experience": 19,
+    "bio": "Lauren is a licensed clinical social worker who supports women through anxiety, the postpartum transition and trauma. The work blends evidence-based tools with genuine compassion.",
+    "max_active_patients": 29,
+    "active_patients": 16,
+    "matches_last_7d": 1,
+    "accepting_new_patients": true,
+    "schedule": [
+      {
+        "day": 1,
+        "start": "09:00",
+        "end": "17:00"
+      },
+      {
+        "day": 2,
+        "start": "09:00",
+        "end": "17:00"
+      },
+      {
+        "day": 3,
+        "start": "17:00",
+        "end": "21:00"
+      },
+      {
+        "day": 4,
+        "start": "17:00",
+        "end": "21:00"
+      },
+      {
+        "day": 5,
+        "start": "09:00",
+        "end": "17:00"
+      }
+    ]
+  },
+  {
+    "id": "clin_073",
+    "full_name": "Danielle Carter",
+    "pronouns": "she/her",
+    "gender": "female",
+    "credentials": "PMHNP-BC",
+    "role": "prescriber",
+    "appointment_types": ["medication"],
+    "licensed_states": ["NC"],
+    "languages": ["english"],
+    "specialties": ["anxiety", "depression", "pregnancy"],
+    "approach_tags": [],
+    "insurances": ["optum", "tricare", "carolina_complete"],
+    "timezone": "America/New_York",
+    "years_experience": 18,
+    "bio": "Danielle is a psychiatric mental health nurse practitioner who supports women through anxiety, depression and pregnancy. Expect a grounded, down-to-earth space to be fully yourself.",
+    "max_active_patients": 83,
+    "active_patients": 83,
+    "matches_last_7d": 9,
+    "accepting_new_patients": false,
+    "schedule": [
+      {
+        "day": 1,
+        "start": "09:00",
+        "end": "17:00"
+      },
+      {
+        "day": 2,
+        "start": "09:00",
+        "end": "17:00"
+      },
+      {
+        "day": 3,
+        "start": "09:00",
+        "end": "17:00"
+      },
+      {
+        "day": 4,
+        "start": "12:00",
+        "end": "17:00"
+      },
+      {
+        "day": 5,
+        "start": "09:00",
+        "end": "17:00"
+      }
+    ]
+  },
+  {
+    "id": "clin_074",
+    "full_name": "Rosa Kapoor",
+    "pronouns": "she/her",
+    "gender": "female",
+    "credentials": "LCSW",
+    "role": "therapist",
+    "appointment_types": ["therapy"],
+    "licensed_states": ["MD", "DC"],
+    "languages": ["english"],
+    "specialties": ["anxiety", "depression", "grief", "parenting"],
+    "approach_tags": [],
+    "insurances": ["aetna", "bcbs", "cigna", "oscar", "carefirst"],
+    "timezone": "America/New_York",
+    "years_experience": 23,
+    "bio": "Rosa is a licensed clinical social worker who supports women through anxiety, depression and grief. The work blends evidence-based tools with genuine compassion.",
+    "max_active_patients": 22,
+    "active_patients": 8,
+    "matches_last_7d": 5,
+    "accepting_new_patients": true,
+    "schedule": [
+      {
+        "day": 1,
+        "start": "08:00",
+        "end": "12:00"
+      },
+      {
+        "day": 2,
+        "start": "08:00",
+        "end": "12:00"
+      },
+      {
+        "day": 3,
+        "start": "17:00",
+        "end": "21:00"
+      },
+      {
+        "day": 4,
+        "start": "08:00",
+        "end": "12:00"
+      },
+      {
+        "day": 4,
+        "start": "17:00",
+        "end": "21:00"
+      },
+      {
+        "day": 5,
+        "start": "08:00",
+        "end": "12:00"
+      },
+      {
+        "day": 5,
+        "start": "17:00",
+        "end": "21:00"
+      }
+    ]
+  },
+  {
+    "id": "clin_075",
+    "full_name": "Rachel Jenkins",
+    "pronouns": "she/her",
+    "gender": "female",
+    "credentials": "LCSW",
+    "role": "therapist",
+    "appointment_types": ["therapy"],
+    "licensed_states": ["MD"],
+    "languages": ["english"],
+    "specialties": ["postpartum", "ocd", "menopause"],
+    "approach_tags": ["trauma_informed"],
+    "insurances": ["bcbs", "unitedhealthcare", "oscar", "carefirst"],
+    "timezone": "America/New_York",
+    "years_experience": 23,
+    "bio": "Rachel is a licensed clinical social worker who supports women through the postpartum transition, OCD and the menopause transition. She focuses on small, steady steps that fit into real life.",
+    "max_active_patients": 25,
+    "active_patients": 20,
+    "matches_last_7d": 0,
+    "accepting_new_patients": true,
+    "schedule": [
+      {
+        "day": 2,
+        "start": "17:00",
+        "end": "21:00"
+      },
+      {
+        "day": 3,
+        "start": "17:00",
+        "end": "21:00"
+      },
+      {
+        "day": 4,
+        "start": "17:00",
+        "end": "21:00"
+      },
+      {
+        "day": 5,
+        "start": "17:00",
+        "end": "21:00"
+      }
+    ]
+  },
+  {
+    "id": "clin_076",
+    "full_name": "Renata Ellis",
+    "pronouns": "she/her",
+    "gender": "female",
+    "credentials": "LPC",
+    "role": "therapist",
+    "appointment_types": ["therapy"],
+    "licensed_states": ["MD"],
+    "languages": ["english"],
+    "specialties": ["depression", "pregnancy", "trauma", "life_transitions", "couples"],
+    "approach_tags": ["trauma_informed"],
+    "insurances": ["aetna", "cigna", "unitedhealthcare", "oscar", "carefirst"],
+    "timezone": "America/New_York",
+    "years_experience": 7,
+    "bio": "Renata is a licensed professional counselor who supports women through depression, pregnancy and trauma. Expect a grounded, down-to-earth space to be fully yourself.",
+    "max_active_patients": 27,
+    "active_patients": 11,
+    "matches_last_7d": 2,
+    "accepting_new_patients": true,
+    "schedule": [
+      {
+        "day": 1,
+        "start": "09:00",
+        "end": "17:00"
+      },
+      {
+        "day": 2,
+        "start": "09:00",
+        "end": "17:00"
+      },
+      {
+        "day": 3,
+        "start": "17:00",
+        "end": "21:00"
+      },
+      {
+        "day": 4,
+        "start": "09:00",
+        "end": "17:00"
+      },
+      {
+        "day": 5,
+        "start": "17:00",
+        "end": "21:00"
+      },
+      {
+        "day": 6,
+        "start": "09:00",
+        "end": "13:00"
+      }
+    ]
+  },
+  {
+    "id": "clin_077",
+    "full_name": "Aisha Johansson",
+    "pronouns": "she/her",
+    "gender": "female",
+    "credentials": "MD",
+    "role": "prescriber",
+    "appointment_types": ["medication"],
+    "licensed_states": ["MD", "DC"],
+    "languages": ["english"],
+    "specialties": ["anxiety", "depression", "postpartum", "pregnancy", "menopause", "trauma"],
+    "approach_tags": ["perinatal_certified"],
+    "insurances": ["humana", "carefirst"],
+    "timezone": "America/New_York",
+    "years_experience": 6,
+    "bio": "Aisha is a psychiatrist (MD) who supports women through anxiety, depression and the postpartum transition. Certified in perinatal mental health (PMH-C). Expect a grounded, down-to-earth space to be fully yourself.",
+    "max_active_patients": 73,
+    "active_patients": 35,
+    "matches_last_7d": 9,
+    "accepting_new_patients": true,
+    "schedule": [
+      {
+        "day": 1,
+        "start": "08:00",
+        "end": "12:00"
+      },
+      {
+        "day": 2,
+        "start": "08:00",
+        "end": "12:00"
+      },
+      {
+        "day": 4,
+        "start": "08:00",
+        "end": "12:00"
+      },
+      {
+        "day": 5,
+        "start": "08:00",
+        "end": "12:00"
+      },
+      {
+        "day": 6,
+        "start": "09:00",
+        "end": "13:00"
+      }
+    ]
+  },
+  {
+    "id": "clin_078",
+    "full_name": "Nicole Ellis",
+    "pronouns": "she/her",
+    "gender": "female",
+    "credentials": "LCSW",
+    "role": "therapist",
+    "appointment_types": ["therapy"],
+    "licensed_states": ["VA", "MD"],
+    "languages": ["english"],
+    "specialties": ["anxiety", "depression", "life_transitions"],
+    "approach_tags": ["trauma_informed"],
+    "insurances": ["aetna", "bcbs", "unitedhealthcare", "medicare"],
+    "timezone": "America/New_York",
+    "years_experience": 17,
+    "bio": "Nicole is a licensed clinical social worker who supports women through anxiety, depression and major life transitions. She focuses on small, steady steps that fit into real life.",
+    "max_active_patients": 25,
+    "active_patients": 16,
+    "matches_last_7d": 7,
+    "accepting_new_patients": true,
+    "schedule": [
+      {
+        "day": 1,
+        "start": "08:00",
+        "end": "17:00"
+      },
+      {
+        "day": 2,
+        "start": "08:00",
+        "end": "17:00"
+      },
+      {
+        "day": 3,
+        "start": "08:00",
+        "end": "17:00"
+      },
+      {
+        "day": 4,
+        "start": "08:00",
+        "end": "12:00"
+      },
+      {
+        "day": 5,
+        "start": "08:00",
+        "end": "17:00"
+      },
+      {
+        "day": 6,
+        "start": "09:00",
+        "end": "13:00"
+      }
+    ]
+  },
+  {
+    "id": "clin_079",
+    "full_name": "Yasmin Herrera",
+    "pronouns": "she/her",
+    "gender": "female",
+    "credentials": "PsyD",
+    "role": "therapist",
+    "appointment_types": ["therapy"],
+    "licensed_states": ["VA", "DC"],
+    "languages": ["english", "spanish"],
+    "specialties": ["anxiety", "depression", "infertility", "birth_trauma"],
+    "approach_tags": ["perinatal_certified", "culturally_responsive"],
+    "insurances": ["aetna", "cigna", "unitedhealthcare", "optum", "carefirst"],
+    "timezone": "America/New_York",
+    "years_experience": 15,
+    "bio": "Yasmin is a doctor of psychology who supports women through anxiety, depression and fertility challenges. Certified in perinatal mental health (PMH-C). Sessions are warm, collaborative and practical.",
+    "max_active_patients": 29,
+    "active_patients": 20,
+    "matches_last_7d": 3,
+    "accepting_new_patients": true,
+    "schedule": [
+      {
+        "day": 1,
+        "start": "17:00",
+        "end": "21:00"
+      },
+      {
+        "day": 2,
+        "start": "17:00",
+        "end": "21:00"
+      },
+      {
+        "day": 3,
+        "start": "12:00",
+        "end": "17:00"
+      },
+      {
+        "day": 4,
+        "start": "12:00",
+        "end": "21:00"
+      },
+      {
+        "day": 5,
+        "start": "17:00",
+        "end": "21:00"
+      }
+    ]
+  },
+  {
+    "id": "clin_080",
+    "full_name": "Danielle Ellis",
+    "pronouns": "she/her",
+    "gender": "female",
+    "credentials": "PsyD",
+    "role": "therapist",
+    "appointment_types": ["therapy"],
+    "licensed_states": ["VA", "MD", "DC"],
+    "languages": ["english", "spanish"],
+    "specialties": ["postpartum", "infertility", "anxiety"],
+    "approach_tags": ["perinatal_certified", "trauma_informed", "culturally_responsive"],
+    "insurances": ["aetna", "bcbs", "oscar", "medicaid", "carefirst"],
+    "timezone": "America/New_York",
+    "years_experience": 12,
+    "bio": "Danielle is a doctor of psychology who supports women through the postpartum transition, fertility challenges and anxiety. Certified in perinatal mental health (PMH-C). Every plan is built together, at a pace that feels right.",
+    "max_active_patients": 18,
+    "active_patients": 16,
+    "matches_last_7d": 9,
+    "accepting_new_patients": true,
+    "schedule": [
+      {
+        "day": 1,
+        "start": "09:00",
+        "end": "17:00"
+      },
+      {
+        "day": 2,
+        "start": "09:00",
+        "end": "17:00"
+      },
+      {
+        "day": 3,
+        "start": "09:00",
+        "end": "17:00"
+      },
+      {
+        "day": 5,
+        "start": "09:00",
+        "end": "17:00"
+      }
+    ]
+  },
+  {
+    "id": "clin_081",
+    "full_name": "Tessa Graham",
+    "pronouns": "she/her",
+    "gender": "female",
+    "credentials": "PMHNP-BC",
+    "role": "prescriber",
+    "appointment_types": ["medication"],
+    "licensed_states": ["VA"],
+    "languages": ["english"],
+    "specialties": ["anxiety", "depression", "pregnancy", "ocd"],
+    "approach_tags": [],
+    "insurances": ["aetna", "bcbs", "unitedhealthcare", "medicare"],
+    "timezone": "America/New_York",
+    "years_experience": 6,
+    "bio": "Tessa is a psychiatric mental health nurse practitioner who supports women through anxiety, depression and pregnancy. The work blends evidence-based tools with genuine compassion.",
+    "max_active_patients": 64,
+    "active_patients": 64,
+    "matches_last_7d": 6,
+    "accepting_new_patients": false,
+    "schedule": [
+      {
+        "day": 1,
+        "start": "08:00",
+        "end": "12:00"
+      },
+      {
+        "day": 2,
+        "start": "08:00",
+        "end": "12:00"
+      },
+      {
+        "day": 3,
+        "start": "08:00",
+        "end": "12:00"
+      },
+      {
+        "day": 4,
+        "start": "08:00",
+        "end": "12:00"
+      },
+      {
+        "day": 5,
+        "start": "08:00",
+        "end": "12:00"
+      }
+    ]
+  },
+  {
+    "id": "clin_082",
+    "full_name": "Simone Fischer",
+    "pronouns": "she/her",
+    "gender": "female",
+    "credentials": "LCSW",
+    "role": "therapist",
+    "appointment_types": ["therapy"],
+    "licensed_states": ["DC"],
+    "languages": ["english"],
+    "specialties": ["anxiety", "postpartum", "pregnancy", "infertility", "parenting"],
+    "approach_tags": [],
+    "insurances": ["optum", "ambetter", "medicaid"],
+    "timezone": "America/New_York",
+    "years_experience": 4,
+    "bio": "Simone is a licensed clinical social worker who supports women through anxiety, the postpartum transition and pregnancy. Every plan is built together, at a pace that feels right.",
+    "max_active_patients": 23,
+    "active_patients": 11,
+    "matches_last_7d": 0,
+    "accepting_new_patients": true,
+    "schedule": [
+      {
+        "day": 2,
+        "start": "12:00",
+        "end": "17:00"
+      },
+      {
+        "day": 3,
+        "start": "12:00",
+        "end": "17:00"
+      }
+    ]
+  },
+  {
+    "id": "clin_083",
+    "full_name": "Jade Okafor",
+    "pronouns": "she/her",
+    "gender": "female",
+    "credentials": "PsyD",
+    "role": "therapist",
+    "appointment_types": ["therapy"],
+    "licensed_states": ["AK"],
+    "languages": ["english"],
+    "specialties": [
+      "pregnancy",
+      "infertility",
+      "pregnancy_loss",
+      "trauma",
+      "life_transitions",
+      "parenting"
+    ],
+    "approach_tags": ["perinatal_certified", "trauma_informed"],
+    "insurances": ["bcbs", "cigna", "medicaid"],
+    "timezone": "America/Anchorage",
+    "years_experience": 12,
+    "bio": "Jade is a doctor of psychology who supports women through pregnancy, fertility challenges and pregnancy loss. Certified in perinatal mental health (PMH-C). Expect a grounded, down-to-earth space to be fully yourself.",
+    "max_active_patients": 19,
+    "active_patients": 12,
+    "matches_last_7d": 3,
+    "accepting_new_patients": true,
+    "schedule": [
+      {
+        "day": 1,
+        "start": "17:00",
+        "end": "21:00"
+      },
+      {
+        "day": 4,
+        "start": "17:00",
+        "end": "21:00"
+      }
+    ]
+  }
+]
