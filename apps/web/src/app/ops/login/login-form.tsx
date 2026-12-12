@@ -6,7 +6,7 @@ import { signIn } from "../actions";
 const field =
   "mt-1.5 w-full rounded-xl border border-teal-800/15 bg-paper px-4 py-2.5 text-teal-900 focus:border-teal-700 focus:outline-none";
 
-export function LoginForm() {
+export function LoginForm({ demo }: { demo?: { name: string; passcode: string } }) {
   const [state, action, pending] = useActionState(signIn, null);
   return (
     <form action={action} className="mt-6 space-y-4">
@@ -17,7 +17,7 @@ export function LoginForm() {
           autoComplete="name"
           required
           minLength={2}
-          defaultValue={state?.name}
+          defaultValue={state?.name ?? demo?.name}
           key={state?.name}
           className={field}
         />
@@ -29,6 +29,7 @@ export function LoginForm() {
           type="password"
           autoComplete="current-password"
           required
+          defaultValue={demo?.passcode}
           className={field}
         />
       </label>

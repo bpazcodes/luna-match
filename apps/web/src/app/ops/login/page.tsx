@@ -1,6 +1,7 @@
 import type { Metadata } from "next";
 import { Suspense } from "react";
 import { Card } from "@/components/ui";
+import { DEMO_SIGN_IN } from "@/lib/ops";
 import { LoginForm } from "./login-form";
 
 export const metadata: Metadata = { title: "Sign in" };
@@ -19,10 +20,11 @@ export default function LoginPage(props: PageProps<"/ops/login">) {
         <Suspense>
           <Expired searchParams={props.searchParams} />
         </Suspense>
-        <LoginForm />
+        <LoginForm demo={DEMO_SIGN_IN.passcode ? DEMO_SIGN_IN : undefined} />
         <p className="mt-6 border-t border-teal-800/10 pt-4 text-xs leading-relaxed text-muted">
-          Demo-grade access: one shared passcode (reviewers will find it in the README). A real
-          deployment would use single sign-on with roles.
+          Demo access: the details are filled in, so just sign in. Change the name if you like;
+          it&rsquo;s saved with every change you make. A real deployment would use single sign-on
+          with roles.
         </p>
       </Card>
     </div>

@@ -15,6 +15,16 @@ import { cookies } from "next/headers";
 import { redirect } from "next/navigation";
 import { ApiError, api } from "./api";
 
+/**
+ * Sign-in details pre-filled on the login page so reviewers only click "Sign in".
+ * The passcode comes from server-side config; set OPS_DEMO_PASSCODE to an empty
+ * value to turn pre-filling off (as a real deployment would, behind SSO).
+ */
+export const DEMO_SIGN_IN = {
+  name: "Demo reviewer",
+  passcode: process.env.OPS_DEMO_PASSCODE ?? "luna-ops-demo",
+};
+
 export const OPS_COOKIE = "luna_ops";
 export const OPS_NAME_COOKIE = "luna_ops_name";
 
