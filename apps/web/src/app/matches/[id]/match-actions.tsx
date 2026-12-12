@@ -3,8 +3,10 @@
 import { useState, useTransition } from "react";
 import { bookSlot, explainMatch, loadClinician } from "@/app/actions";
 import { Button, buttonClasses, SparkIcon, Spinner } from "@/components/ui";
+import type { BreakdownItem } from "@/lib/breakdown";
 import { cn } from "@/lib/cn";
 import { formatDateTime, formatDay, formatTime, zoneLabel } from "@/lib/format";
+import { MatchChecklist } from "./match-checklist";
 
 type Panel = "why" | "book" | null;
 type Explanation = { text: string; source: "llm" | "template" };
@@ -15,11 +17,14 @@ export function MatchActions({
   clinicianId,
   firstName,
   timeZone,
+  checklist,
 }: {
   matchId: string;
   clinicianId: string;
   firstName: string;
   timeZone: string;
+  /** What the patient asked for, met or not: shown under the explanation. */
+  checklist: BreakdownItem[];
 }) {
   const [panel, setPanel] = useState<Panel>(null);
   const [explanation, setExplanation] = useState<Explanation | null>(null);
@@ -96,6 +101,8 @@ export function MatchActions({
               </p>
             </div>
           )}
+          {/* The checklist is plain data, so it shows right away, even while the text loads. */}
+          {panel === "why" && <MatchChecklist items={checklist} firstName={firstName} />}
 
           {panel === "book" && profile && (
             <SlotPicker

@@ -18,6 +18,7 @@ import { Suspense } from "react";
 import {
   Avatar,
   Card,
+  CheckIcon,
   Chip,
   ClockIcon,
   CrisisNotice,
@@ -26,6 +27,7 @@ import {
   ScoreRing,
 } from "@/components/ui";
 import { ApiError, matchApi } from "@/lib/api";
+import { buildBreakdown } from "@/lib/breakdown";
 import { timezoneOf } from "@/lib/format";
 import { MatchActions } from "./match-actions";
 
@@ -137,7 +139,12 @@ async function Results({ params }: { params: PageProps<"/matches/[id]">["params"
               <ol className="mt-4 space-y-4">
                 {group.results.map((result) => (
                   <li key={result.clinician_id}>
-                    <MatchCard result={result} matchId={match.match_id} timeZone={timeZone} />
+                    <MatchCard
+                      result={result}
+                      intake={intake}
+                      matchId={match.match_id}
+                      timeZone={timeZone}
+                    />
                   </li>
                 ))}
               </ol>
@@ -151,71 +158,62 @@ async function Results({ params }: { params: PageProps<"/matches/[id]">["params"
 
 function MatchCard({
   result,
+  intake,
   matchId,
   timeZone,
 }: {
   result: MatchResult;
+  intake: MatchResponse["intake"];
   matchId: string;
   timeZone: string;
 }) {
   const availability =
     result.explanation.split(" · ").find((part) => /available|opening/i.test(part)) ??
     "Openings vary";
-  const chips = result.overlapping_attributes.filter(
-    (o) => o.attribute !== "availability" && o.attribute !== "appointment_type",
-  );
+  const { items, summary } = buildBreakdown(intake, result);
+  const allMet = items.every((i) => i.met);
 
   return (
     <Card className="p-5 sm:p-6">
-      <div className="flex items-start gap-4">
+      {/* Avatar · name and details · score. On wider screens the details sit right under
+          the name; on phones they run full width below. */}
+      <div className="grid grid-cols-[auto_minmax(0,1fr)_auto] items-start gap-x-4 gap-y-3">
         <Avatar name={result.full_name} id={result.clinician_id} />
-        <div className="min-w-0 flex-1">
+        <div className="self-center sm:self-start">
           <h4 className="text-lg font-semibold leading-snug text-teal-900">
             {result.full_name}, {result.credentials}
           </h4>
           <p className="text-sm text-muted">{result.pronouns}</p>
         </div>
-        <ScoreRing score={result.score} />
+        <div className="sm:row-span-2">
+          <ScoreRing score={result.score} />
+        </div>
+
+        <div className="col-span-3 flex flex-col items-start gap-2 sm:col-span-1 sm:col-start-2">
+          <p
+            className={
+              result.available
+                ? "inline-flex items-center gap-1.5 rounded-full bg-amber-50 px-3 py-1 text-sm font-semibold text-teal-900 ring-1 ring-amber-400/50"
+                : "inline-flex items-center gap-1.5 rounded-full bg-cream-deep px-3 py-1 text-sm font-medium text-teal-900"
+            }
+          >
+            <ClockIcon /> {availability}
+          </p>
+          <p className="flex items-center gap-1.5 text-sm text-teal-900/80">
+            <span className={allMet ? "text-teal-700" : "text-amber-400"}>
+              {allMet ? <CheckIcon /> : <DiffIcon />}
+            </span>
+            {summary}
+          </p>
+        </div>
       </div>
-
-      <div className="mt-3 sm:pl-16">
-        <p
-          className={
-            result.available
-              ? "inline-flex items-center gap-1.5 rounded-full bg-amber-50 px-3 py-1 text-sm font-semibold text-teal-900 ring-1 ring-amber-400/50"
-              : "inline-flex items-center gap-1.5 rounded-full bg-cream-deep px-3 py-1 text-sm font-medium text-teal-900"
-          }
-        >
-          <ClockIcon /> {availability}
-        </p>
-      </div>
-
-      <ul className="mt-4 flex flex-wrap gap-2 sm:pl-16" aria-label="What matches">
-        {chips.map((o) => (
-          <li key={`${o.attribute}-${o.value}`}>
-            <Chip>{o.label}</Chip>
-          </li>
-        ))}
-      </ul>
-
-      {result.differences.length > 0 && (
-        <ul className="mt-3 space-y-1.5 sm:pl-16" aria-label="What's different">
-          {result.differences.map((d) => (
-            <li key={d} className="flex items-start gap-2 text-sm text-teal-900/80">
-              <span className="mt-px text-amber-400">
-                <DiffIcon />
-              </span>
-              {d}
-            </li>
-          ))}
-        </ul>
-      )}
 
       <MatchActions
         matchId={matchId}
         clinicianId={result.clinician_id}
         firstName={result.full_name.split(" ")[0] ?? result.full_name}
         timeZone={timeZone}
+        checklist={items}
       />
     </Card>
   );

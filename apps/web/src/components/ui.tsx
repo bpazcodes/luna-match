@@ -219,6 +219,11 @@ export const CheckIcon = () => (
     <path d="m5 12.5 4.5 4.5L19 7.5" />
   </svg>
 );
+export const CrossIcon = () => (
+  <svg {...iconProps} aria-hidden="true">
+    <path d="m7 7 10 10M17 7 7 17" />
+  </svg>
+);
 export const InfoIcon = () => (
   <svg {...iconProps} aria-hidden="true">
     <circle cx="12" cy="12" r="9" />
