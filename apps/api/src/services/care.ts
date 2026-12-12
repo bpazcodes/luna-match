@@ -6,14 +6,8 @@
  *
  * The switching rules themselves live in the engine (packages/engine/src/switching.ts).
  */
-import { decideSwitch, escalationFor } from "@luna/engine";
-import {
-  type Booking,
-  FEEDBACK_REASONS,
-  labelOf,
-  type SessionFeedback,
-  type SwitchDecision,
-} from "@luna/shared";
+import { decideSwitch, escalationFor, switchMessage } from "@luna/engine";
+import { type Booking, FEEDBACK_REASONS, labelOf, type SessionFeedback } from "@luna/shared";
 import { and, asc, eq, ne, sql } from "drizzle-orm";
 import { bookings, clinicians, sessionFeedback } from "../db/schema";
 import type { Deps } from "../deps";
@@ -187,19 +181,6 @@ export function feedbackHistory(deps: Deps, patientRef: string, clinicianId: str
     .all();
 }
 
-export function patientMessage(decision: SwitchDecision, clinicianFirstName: string): string {
-  switch (decision) {
-    case "continue":
-      return `We're glad it's going well. Your next session with ${clinicianFirstName} is easy to book.`;
-    case "encourage_second_session":
-      return `Thank you for telling us. First sessions can feel uncertain, and a second one often helps you both settle in. If it still doesn't feel right after that, we'll help you find someone new.`;
-    case "rematch_unlocked":
-      return `Thank you for giving it another try. Let's find you a better fit. A Care Navigator has been told and may reach out to help.`;
-    case "urgent_rematch":
-      return `Thank you for telling us. You won't be matched with ${clinicianFirstName} again, and a Care Navigator will contact you shortly. If you are in crisis, call or text 988.`;
-  }
-}
-
 export async function submitFeedback(deps: Deps, input: SessionFeedback) {
   const booking = getBooking(deps, input.booking_id);
   if (!booking) return { ok: false as const, reason: "booking_not_found" as const };
@@ -250,7 +231,7 @@ export async function submitFeedback(deps: Deps, input: SessionFeedback) {
     decision,
     can_rematch: decision === "rematch_unlocked" || decision === "urgent_rematch",
     sessions_with_clinician: history.length,
-    message: patientMessage(decision, clinician?.full_name.split(" ")[0] ?? "your clinician"),
+    message: switchMessage(decision, clinician?.full_name.split(" ")[0] ?? "your clinician"),
     escalation_id: escalation?.id ?? null,
   };
 }

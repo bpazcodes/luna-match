@@ -5,7 +5,8 @@
   "type": "module",
   "description": "Pure matching logic: no database, no network. Every rule is unit-tested.",
   "exports": {
-    ".": "./src/index.ts"
+    ".": "./src/index.ts",
+    "./switching": "./src/switching.ts"
   },
   "scripts": {
     "typecheck": "tsc -p tsconfig.json",

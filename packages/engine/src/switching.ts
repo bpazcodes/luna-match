@@ -45,3 +45,17 @@ export function escalationFor(decision: SwitchDecision): "urgent" | "normal" | n
   if (decision === "rematch_unlocked") return "normal";
   return null;
 }
+
+/** What the patient reads after each decision. Warm, plain, and always says what happens next. */
+export function switchMessage(decision: SwitchDecision, clinicianFirstName: string): string {
+  switch (decision) {
+    case "continue":
+      return `We're glad it's going well. Your next session with ${clinicianFirstName} is easy to book.`;
+    case "encourage_second_session":
+      return `Thank you for telling us. First sessions can feel uncertain, and a second one often helps you both settle in. If it still doesn't feel right after that, we'll help you find someone new.`;
+    case "rematch_unlocked":
+      return `Thank you for giving it another try. Let's find you a better fit. A Care Navigator has been told and may reach out to help.`;
+    case "urgent_rematch":
+      return `Thank you for telling us. You won't be matched with ${clinicianFirstName} again, and a Care Navigator will contact you shortly. If you are in crisis, call or text 988.`;
+  }
+}

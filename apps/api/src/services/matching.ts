@@ -106,6 +106,7 @@ export async function previewMatch(deps: Deps, intake: PatientIntake, draft: Eng
         full_name: r.full_name,
         score: r.score,
         match_type: r.match_type,
+        group: r.group.label,
       }),
     );
   const current = rank(config);
