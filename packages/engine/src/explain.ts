@@ -190,6 +190,8 @@ export function relaxationMessage(preference: RelaxablePreference, intake: Patie
 // ── Result groups (section headings on the results page) ────────────────────
 
 export const FULL_MATCH_GROUP = { key: "full", label: "Best matches for you" } as const;
+/** Urgent patients only: the soonest opening, when no other result can see them within 72 hours. */
+export const SOONEST_GROUP = { key: "soonest", label: "Soonest available" } as const;
 
 /** How each preference reads as a heading when the group meets it, or misses it. */
 function headingParts(

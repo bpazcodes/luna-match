@@ -1,4 +1,6 @@
 /** Fallbacks: the relaxation ladder and what the patient is told. */
+
+import { DEFAULT_ENGINE_CONFIG } from "@luna/shared";
 import { describe, expect, it } from "vitest";
 import { ids, makeClinician, match, slotIn } from "./test-fixtures";
 
@@ -112,5 +114,65 @@ describe("relaxation ladder", () => {
       });
       expect(out.results[0]?.group).toEqual({ key: "current", label: "Your current clinician" });
     });
+  });
+});
+
+describe("urgent safety net", () => {
+  // Three full matches who only open in 10 days, and one clinician who can see the
+  // patient within the hour but has no evening openings.
+  const setup = () => {
+    const slowFull = [makeClinician(), makeClinician(), makeClinician()];
+    const fast = makeClinician();
+    const availability = {
+      ...Object.fromEntries(slowFull.map((c) => [c.id, slotIn(240, ["evening"])])),
+      [fast.id]: slotIn(1),
+    };
+    return { slowFull, fast, clinicians: [...slowFull, fast], availability };
+  };
+
+  it("shows the soonest opening to an urgent patient when no full match can see her in 72 hours", () => {
+    const { slowFull, fast, clinicians, availability } = setup();
+    const out = match(clinicians, {
+      intake: { urgency_level: "immediate", preferred_time_slots: ["evening"] },
+      availability,
+    });
+    expect(ids(out)).toEqual([...slowFull.map((c) => c.id), fast.id]);
+    const soonest = out.results[3];
+    expect(soonest?.group).toEqual({ key: "soonest", label: "Soonest available" });
+    expect(soonest?.available).toBe(true);
+    expect(soonest?.match_type).toBe("close");
+    const evaluation = out.evaluations.find((e) => e.clinician_id === fast.id);
+    expect(evaluation?.reason_codes).toContain("SOONEST_FOR_URGENT");
+  });
+
+  it("leaves flexible patients' results unchanged", () => {
+    const { slowFull, clinicians, availability } = setup();
+    const out = match(clinicians, {
+      intake: { urgency_level: "flexible", preferred_time_slots: ["evening"] },
+      availability,
+    });
+    expect(ids(out)).toEqual(slowFull.map((c) => c.id));
+  });
+
+  it("adds nothing when a shown clinician already opens within 72 hours", () => {
+    const { slowFull, clinicians, availability } = setup();
+    const [first] = slowFull;
+    if (!first) throw new Error("fixture needs a clinician");
+    const out = match(clinicians, {
+      intake: { urgency_level: "immediate", preferred_time_slots: ["evening"] },
+      availability: { ...availability, [first.id]: slotIn(60, ["evening"]) },
+    });
+    expect(out.results.some((r) => r.group.key === "soonest")).toBe(false);
+  });
+
+  it("stays within max_results", () => {
+    const { clinicians, availability } = setup();
+    const out = match(clinicians, {
+      intake: { urgency_level: "immediate", preferred_time_slots: ["evening"] },
+      availability,
+      config: { ...DEFAULT_ENGINE_CONFIG, max_results: 3 },
+    });
+    expect(out.results).toHaveLength(3);
+    expect(out.results[2]?.group.key).toBe("soonest");
   });
 });

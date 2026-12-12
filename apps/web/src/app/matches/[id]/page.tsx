@@ -116,7 +116,8 @@ async function Results({ params }: { params: PageProps<"/matches/[id]">["params"
             We don&rsquo;t currently have{" "}
             {intake.appointment_type === "medication" ? "a prescriber" : "a therapist"} licensed in{" "}
             {labelOf(STATES, intake.state)} with space for new patients. Our Care Navigation team
-            has been told and will help you find the right care, including options outside LunaJoy.
+            has been alerted and can help you find the right care, including options outside
+            LunaJoy.
           </p>
         </Card>
       ) : (
@@ -136,6 +137,12 @@ async function Results({ params }: { params: PageProps<"/matches/[id]">["params"
               >
                 {group.label}
               </h3>
+              {group.key === "soonest" && (
+                <p className="mt-1 text-sm text-teal-900/75">
+                  None of the clinicians above can see you in the next 3 days. This one can, though
+                  they don&rsquo;t match everything you asked for.
+                </p>
+              )}
               <ol className="mt-4 space-y-4">
                 {group.results.map((result) => (
                   <li key={result.clinician_id}>

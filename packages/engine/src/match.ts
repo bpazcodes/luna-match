@@ -3,7 +3,7 @@
  *
  *   intake → hard eligibility → feature scores → fit score
  *          → load nudge + override boost → rank (full matches first)
- *          → relaxation ladder → explain
+ *          → relaxation ladder → urgent safety net → explain
  *
  * Pure function: no database, no network, no clock. Same input → same output,
  * which is what makes every match in the audit log replayable.
@@ -31,6 +31,7 @@ import {
   FULL_MATCH_GROUP,
   reasonCodes,
   relaxationMessage,
+  SOONEST_GROUP,
 } from "./explain";
 import { FEATURES, isAvailable, isInNetwork, unmetPreferences } from "./features";
 import { activeOverrides, boostFor, checkEligibility, fitScore, loadNudge } from "./scoring";
@@ -146,10 +147,21 @@ export function runMatch(input: MatchInput): MatchOutput {
   candidates.sort(compareCandidates);
 
   // 4. Relaxation ladder: loosen one preference at a time until enough clinicians qualify.
-  const { shown, relaxed } = selectWithRelaxation(candidates, config);
+  const selection = selectWithRelaxation(candidates, config);
+  const relaxed = selection.relaxed;
+
+  // 4b. Urgent safety net: if nobody shown can see an urgent patient within 72 hours but an
+  //     eligible clinician can, show the soonest one too, even if they miss a preference.
+  const soonest =
+    patient.urgency_level === "immediate"
+      ? soonestAvailable(candidates, selection.shown, asOf)
+      : undefined;
+  const shown = soonest
+    ? withSoonest(selection.shown, soonest, config.max_results)
+    : selection.shown;
 
   // 5. Patient-facing results, with the section heading each one sits under.
-  const groupOf = groupLabeler(shown, patient, config);
+  const groupOf = groupLabeler(shown, patient, config, soonest);
   const results: MatchResult[] = shown.map((c, index) => ({
     rank: index + 1,
     clinician_id: c.clinician.id,
@@ -184,6 +196,7 @@ export function runMatch(input: MatchInput): MatchOutput {
         ...reasonCodes(patient, c.availability, c.features, asOf),
         ...(c.boost > 0 ? ["OVERRIDE_BOOST"] : []),
         ...(c.pinned ? ["CONTINUITY_OF_CARE"] : []),
+        ...(c === soonest ? ["SOONEST_FOR_URGENT"] : []),
       ],
       rank: rankOf.get(c.clinician.id) ?? null,
     });
@@ -237,12 +250,48 @@ function selectWithRelaxation(ranked: Candidate[], config: EngineConfig) {
   return { shown: pool.slice(0, config.max_results), relaxed };
 }
 
+/** The eligible clinician with the earliest opening within 72 hours, if none is shown yet. */
+function soonestAvailable(
+  ranked: Candidate[],
+  shown: Candidate[],
+  asOf: string,
+): Candidate | undefined {
+  const opensSoon = (c: Candidate) => isAvailable(c.availability.next_available_at, asOf);
+  if (shown.some(opensSoon)) return undefined;
+  // `ranked` is already in rank order, so ties on time keep the better-ranked clinician.
+  return ranked
+    .filter((c) => !shown.includes(c) && opensSoon(c))
+    .reduce<Candidate | undefined>(
+      (best, c) =>
+        !best ||
+        Date.parse(c.availability.next_available_at as string) <
+          Date.parse(best.availability.next_available_at as string)
+          ? c
+          : best,
+      undefined,
+    );
+}
+
+/** Puts the soonest clinician after full matches and before close ones, within max_results. */
+function withSoonest(shown: Candidate[], soonest: Candidate, maxResults: number): Candidate[] {
+  const kept = shown.length >= maxResults ? shown.slice(0, maxResults - 1) : shown;
+  const firstClose = kept.findIndex((c) => !c.pinned && c.unmet.length > 0);
+  return firstClose === -1
+    ? [...kept, soonest]
+    : [...kept.slice(0, firstClose), soonest, ...kept.slice(firstClose)];
+}
+
 /**
  * Close matches are grouped by exactly which preferences they miss. Headings name only the
  * preferences that differ between the groups on screen, so each heading explains its group.
  */
-function groupLabeler(shown: Candidate[], patient: PatientIntake, config: EngineConfig) {
-  const close = shown.filter((c) => c.unmet.length > 0 && !c.pinned);
+function groupLabeler(
+  shown: Candidate[],
+  patient: PatientIntake,
+  config: EngineConfig,
+  soonest?: Candidate,
+) {
+  const close = shown.filter((c) => c.unmet.length > 0 && !c.pinned && c !== soonest);
   const keyOf = (unmet: readonly RelaxablePreference[]) => `close:${[...unmet].sort().join("+")}`;
   const missedAnywhere = new Set(close.flatMap((c) => c.unmet));
   const distinguishing = [...missedAnywhere].filter(
@@ -251,6 +300,7 @@ function groupLabeler(shown: Candidate[], patient: PatientIntake, config: Engine
 
   return (c: Candidate): MatchResult["group"] => {
     if (c.pinned) return { key: "current", label: "Your current clinician" };
+    if (c === soonest) return { ...SOONEST_GROUP };
     if (c.unmet.length === 0) return { ...FULL_MATCH_GROUP };
     return {
       key: keyOf(c.unmet),
