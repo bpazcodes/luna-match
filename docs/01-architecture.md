@@ -75,7 +75,7 @@ The brief asks the engine to "integrate with real-time data sources (e.g., data 
 - **The vendor's data changes on its own** through the feed simulator, so rankings visibly shift between two identical requests. The ops Overview streams these events (server-sent events through a web route that keeps the passcode server-side).
 - **The engine never knows where data came from.** The API builds an `AvailabilitySnapshot` and a clinician list through `sources/`, and passes them in.
 
-**In production**, the same interfaces would read from LunaHub's EHR / scheduling vendor (webhooks or API) and from the data lake (change-data-capture or a feature store for caseload and match counts). Only `apps/api/src/sources` and the scheduling client would change, and a production version would keep matching on profile data, with availability marked unverified, if the scheduling source were briefly unreachable.
+**In production**, the same interfaces would read from LunaHub's EHR / scheduling vendor (webhooks or API) and from the data lake (change-data-capture or a feature store for caseload and match counts). Only `apps/api/src/sources` and the scheduling client would change, and a production version would keep matching on profile data, with availability marked unverified, if the scheduling source were briefly unreachable. Each vendor call already gives up after 5 seconds.
 
 ## Tech stack
 
@@ -111,7 +111,7 @@ The brief asks the engine to "integrate with real-time data sources (e.g., data 
 
 ## Designed to scale
 
-- **States and providers.** Candidates are pre-filtered by state with an indexed query before scoring. Scoring is linear in the candidates for one state; thousands per state still match in milliseconds. Past that, cache candidate sets per state and appointment type.
+- **States and providers.** Candidates are filtered by state in SQL before scoring. Today that filter reads the licensed states from each profile's JSON, which is fine for the demo roster (about 8 ms per match at p50); at a larger scale, a state-license table with an index would replace it. Scoring is linear in the candidates for one state, and candidate sets can be cached per state and appointment type.
 - **Algorithm complexity.** Features are a registry. Adding one (the clinical match score is already there behind a flag) means one function, one weight and one test. A learned model could be added as another feature without changing the pipeline.
 - **Traffic.** The engine keeps no state, so API instances scale horizontally. SQLite becomes Postgres; the audit log becomes an append-only table streamed to the warehouse with retention rules.
 - **Operations.** Weights and overrides live in the database, versioned, and are changed from the console without a deploy.

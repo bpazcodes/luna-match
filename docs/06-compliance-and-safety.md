@@ -18,13 +18,16 @@ The brief asks the engine to "log all match outcomes for auditing and compliance
 | What live data did the engine see?                        | The availability snapshot and each clinician's caseload and match count at that moment.                                                                                                                                                |
 | Can you prove it?                                         | Replay re-runs the engine on the stored inputs and stored configuration and reports "Identical" or the differences.                                                                                                                    |
 | Who changed the rules?                                    | Configuration versions and overrides record author, note or reason, and time. Revoked overrides keep `revoked_by` and `revoked_at`.                                                                                                    |
-| Who escalated or resolved what?                           | Escalations record type, priority, summary, and who resolved them and when.                                                                                                                                                            |
+| Who escalated or resolved what?                           | Escalations record type, priority, summary and status. Who resolved them isn't recorded yet.                                                                                                                                           |
 
 Audit records are append-only in normal operation (the demo has a "Reset demo data" button for reviewers).
 
 ### Before production
 
 - **Console access** is a shared passcode with a typed name. Production needs single sign-on, roles (who can change weights, who can only view) and an access log.
+- **Replay inputs.** Replay uses the stored availability, load, overrides and configuration, but today's clinician profiles, and the engine's code version isn't stored. A profile edit or code change since the match shows up as a difference. Production would store a profile snapshot and the engine version with each match.
+- **Attribution.** Configuration versions and overrides record who made them; resolving an escalation and activating a version don't yet record who did it or when.
+- **Care Navigation follow-up.** Escalations carry a random patient reference, not contact details, so in this prototype nobody can actually be reached. Inside LunaHub the patient would be signed in, and the escalation would link to her account.
 - **Retention.** No retention or deletion policy is implemented. Production would stream audit records to a warehouse with a defined retention period.
 
 ## Data minimization
@@ -45,7 +48,7 @@ AI is used for one thing: wording the "Why this match?" paragraph.
 
 - **It doesn't decide anything.** The engine ranks deterministically; the model receives the finished breakdown and puts it into plain words.
 - **What is sent:** the patient's matching preferences (state, insurance, language, focus areas, times, urgency) and the fictional clinician's profile facts and match breakdown. No name, contact details or patient reference.
-- **No storage at the provider:** each request sets `store: false`.
+- **Not stored for later retrieval:** each request sets `store: false`. The provider may still keep data for a limited time for abuse monitoring under its own policy; only a zero-data-retention agreement removes that.
 - **Guardrails in the prompt:** use only the facts provided, no invented experience or outcomes, no scores or internal rules, no diagnosis, clinical advice or promises.
 - **Always a fallback:** no key, an error, a timeout, a refusal or an incomplete answer all fall back to a template. Each explanation records whether it came from the model or the template, and which model.
 
@@ -56,7 +59,7 @@ AI is used for one thing: wording the "Why this match?" paragraph.
 LunaJoy serves women during pregnancy and after birth, when risk can rise quickly. The prototype keeps the safety layer light and honest:
 
 - **Urgent intake:** choosing "as soon as possible" shows a calm notice with **988** (Suicide & Crisis Lifeline, call or text) and the Care Navigator, above the results. The urgent weight profile puts availability first.
-- **No opening soon:** if none of an urgent patient's matches has an opening within 72 hours, Care Navigation gets an **urgent** escalation.
+- **No opening soon:** if none of an urgent patient's matches can see her within 72 hours, the soonest eligible clinician is added under "Soonest available"; if nobody eligible can, Care Navigation gets an **urgent** escalation.
 - **Feedback safety exception:** "I felt unsafe or disrespected" lets the patient switch right away, shows 988, leaves that clinician out of the re-match results, and sends an **urgent** escalation.
 - **Error pages** include the 988 link.
 

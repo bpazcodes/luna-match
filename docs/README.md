@@ -10,4 +10,4 @@
 | 6   | [Compliance & safety](06-compliance-and-safety.md)       | Audit trail, data minimization, AI use, safety layer, what the prototype doesn't claim                                  |
 | 7   | [Operations runbook](07-operations-runbook.md)           | Using the Care team console, playbooks, configuration                                                                   |
 | 8   | [Metrics](08-metrics.md)                                 | North star, live KPIs, what to add with outcome data                                                                    |
-| 9   | [Decisions & trade-offs](09-decisions-and-trade-offs.md) | Trade-offs and limitations of this version                                                                              |
+| 9   | [Decisions & trade-offs](09-decisions-and-trade-offs.md) | Trade-offs, limitations, what to validate first                                                                         |

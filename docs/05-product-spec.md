@@ -78,7 +78,8 @@ As a patient, I want to pick a slot and book it from my results.
 As a patient who says I need care as soon as possible, I want to know where to get help immediately.
 
 - With urgency "as soon as possible", the results page shows a calm notice with 988 and the Care Navigator, above the matches.
-- If none of my matches can see me within 72 hours, a Care Navigator is alerted urgently.
+- If none of my matches can see me within 72 hours but another eligible clinician can, that clinician is added under **Soonest available**, even if they miss a preference.
+- If nobody eligible can see me within 72 hours, a Care Navigator is alerted urgently.
 
 **P8. Switch clinicians when it isn't working.**
 As a patient, I want a fair way to change clinicians.
@@ -94,7 +95,7 @@ As a patient, I want a fair way to change clinicians.
 As a Care Navigator, I want one inbox of patients who need follow-up.
 
 - Escalations appear for safety concerns (urgent), urgent patients with no opening within 72 hours (urgent), supply gaps, and unlocked re-matches.
-- Urgent items are listed first; each links to the match in the audit log; resolving records who resolved it.
+- Urgent items are listed first; each links to the match in the audit log and can be marked resolved.
 - If a webhook URL is configured, each escalation is also POSTed there (for n8n or Zapier → Asana, GoHighLevel, Slack). The payload carries a random patient reference, never identity.
 
 ### Operations
@@ -109,7 +110,7 @@ As an operations manager, I want to change how much each factor counts.
 **O2. Handle exceptions.**
 As an operations manager, I want to exclude, pause or boost a clinician for a reason.
 
-- Each override needs a reason, can be limited to states or insurers, and can end after 7, 14, 30 or 90 days or never.
+- Each override needs a reason, can be limited to states (or insurers, through the API), and can end after 7, 14, 30 or 90 days or never.
 - A boost is capped at 5 points, so it can't lift a poor fit over a good one.
 - Overrides can be revoked; nothing is deleted. Each match lists the overrides that affected it.
 

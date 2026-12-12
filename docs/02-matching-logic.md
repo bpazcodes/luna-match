@@ -15,7 +15,8 @@ flowchart TD
   S --> R["4 · Rank score<br/>fit + load nudge (±2.5) + override boost (≤5)"]
   R --> G["5 · Order<br/>current clinician → full matches → close matches"]
   G --> X["6 · Relaxation ladder<br/>only if fewer than 3 full matches"]
-  X --> O["7 · Results + explanations<br/>+ audit record"]
+  X --> U["7 · Urgent safety net<br/>soonest opening if nobody shown is within 72 h"]
+  U --> O["8 · Results + explanations<br/>+ audit record"]
 ```
 
 Three ideas shape everything below:
@@ -114,11 +115,13 @@ Every override that affected a match is listed in its audit record, and the full
 Results are ordered by, in turn:
 
 1. **Current clinician first** (continuity of care), when applicable.
-2. **Relaxation level.** Full matches (every stated preference met) come before close matches. Among close matches, missing an easier preference ranks above missing a harder one: someone who speaks Portuguese but is out-of-network ranks above someone in-network who doesn't.
+2. **Relaxation level.** Full matches (every stated preference at least partly met) come before close matches. Among close matches, missing an easier preference ranks above missing a harder one: someone who speaks Portuguese but is out-of-network ranks above someone in-network who doesn't.
 3. **Rank score** (fit + nudge + boost).
 4. **Clinician id**, as a deterministic tie-break.
 
-A preference counts as **met** when its score is above zero: covering one of two focus areas, or having openings in one of two windows, still meets it.
+A preference counts as **met** when its score is above zero: covering one of two focus areas, or having openings in one of two windows, still meets it. The patient still sees the difference: the ✓/✗ list under "Why this match?" checks each focus area and time window separately.
+
+**Urgent safety net.** For an urgent patient, if none of the results can see her within 72 hours but another eligible clinician can, the soonest one is added under **Soonest available**, even if they miss a preference. Full matches still come first, so this is what keeps a slow full match from hiding the only fast opening.
 
 ## 7. Fallbacks: the relaxation ladder
 
@@ -207,4 +210,4 @@ Negative means a rating of 1–2 or "I don't want to continue". Feedback is requ
 
 ## 11. Safety layer
 
-When `urgency_level` is `immediate`, the results page shows a calm notice with 988 (Suicide & Crisis Lifeline) and the Care Navigator. If none of the urgent patient's matches has an opening within 72 hours, an urgent escalation goes to Care Navigation. This prototype does not screen for risk; it makes help visible and gets a human involved without overreaching.
+When `urgency_level` is `immediate`, the results page shows a calm notice with 988 (Suicide & Crisis Lifeline) and the Care Navigator. If none of her matches can see her within 72 hours, the soonest eligible clinician is added under "Soonest available" (see Ranking); if nobody eligible can, an urgent escalation goes to Care Navigation. This prototype does not screen for risk; it makes help visible and gets a human involved without overreaching.

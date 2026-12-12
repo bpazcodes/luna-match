@@ -67,7 +67,7 @@ The roster is shaped like a real perinatal practice: 65 therapists and 18 prescr
 | `available`                                       | An open slot within 72 hours                                                                 |
 | `overlapping_attributes`                          | `{ attribute, value, label }` for each thing that matches                                    |
 | `rank`, `clinician_id`, `pronouns`, `credentials` | Display                                                                                      |
-| `match_type`                                      | `full` (meets every stated preference) or `close`                                            |
+| `match_type`                                      | `full` (meets every stated preference, at least partly) or `close`                           |
 | `next_available_at`                               | ISO time of the earliest opening                                                             |
 | `differences`                                     | For close matches, what differs, in plain words                                              |
 | `in_network`                                      | Insurance match                                                                              |

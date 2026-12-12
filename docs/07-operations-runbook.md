@@ -50,7 +50,7 @@ A boost is capped at 5 points in total, so it reorders clinicians who fit about 
 | Supply gap (nobody can serve this state and appointment type) | Normal, or urgent if the patient is urgent | Offer the waitlist and outside options. Log the state for recruiting.                                                                                    |
 | Re-match requested (two dissatisfied sessions)                | Normal                                     | Check in with the patient; help them choose from the new matches.                                                                                        |
 
-Open the linked match from the escalation to see what the patient saw. **Resolve** records your name and time.
+Open the linked match from the escalation to see what the patient saw, then **Resolve** it. The prototype records that it was resolved, not by whom.
 
 If `ESCALATION_WEBHOOK_URL` is set on the API, each escalation is also POSTed there as JSON. That's how it would reach Asana, GoHighLevel or Slack through an n8n or Zapier workflow.
 

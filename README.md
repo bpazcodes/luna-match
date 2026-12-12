@@ -100,7 +100,7 @@ The API creates and seeds its SQLite database on first start. No environment var
 
 ## Limitations
 
-This is a prototype: clinicians and data are fictional, scheduling runs against a mock vendor, console access is a shared demo passcode, and it isn't HIPAA compliant. The trade-offs behind it are in [docs/09-decisions-and-trade-offs.md](docs/09-decisions-and-trade-offs.md).
+This is a prototype: clinicians and data are fictional, scheduling runs against a mock vendor, console access is a shared demo passcode, and it isn't HIPAA compliant. The limitations of this version, the trade-offs behind them and what I'd validate first are in [docs/09-decisions-and-trade-offs.md](docs/09-decisions-and-trade-offs.md).
 
 ## How this was built
 
