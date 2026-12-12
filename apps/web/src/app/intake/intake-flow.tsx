@@ -214,7 +214,10 @@ export function IntakeFlow() {
             )}
 
             {step === "person" && (
-              <Question title="Who would you feel most comfortable with?" hint="Both are optional.">
+              <Question
+                title="Who would you feel most comfortable with?"
+                hint="We'll look first for clinicians who speak your language."
+              >
                 <SubLabel>Language for your sessions</SubLabel>
                 <RadioCards
                   name="language"
@@ -224,7 +227,7 @@ export function IntakeFlow() {
                   onChange={(v) => update({ language: v })}
                   options={LANGUAGES.map((l) => ({ value: l.id, label: l.label }))}
                 />
-                <SubLabel className="mt-7">Clinician&rsquo;s gender</SubLabel>
+                <SubLabel className="mt-7">Clinician&rsquo;s gender (optional)</SubLabel>
                 <RadioCards
                   name="gender_preference"
                   columns={2}

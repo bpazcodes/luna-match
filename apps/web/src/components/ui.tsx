@@ -154,30 +154,32 @@ export function Avatar({
 
 /** Match score as a ring. The number is the patient-facing fit, 0–100. */
 export function ScoreRing({ score }: { score: number }) {
-  const r = 22;
+  const r = 23;
   const circumference = 2 * Math.PI * r;
   return (
     <div
-      className="relative size-14 shrink-0"
+      className="relative size-16 shrink-0"
       role="img"
       aria-label={`Match score ${score} out of 100`}
     >
       <svg viewBox="0 0 52 52" className="size-full -rotate-90" aria-hidden="true">
-        <circle cx="26" cy="26" r={r} fill="none" stroke="var(--color-teal-50)" strokeWidth="5" />
+        <circle cx="26" cy="26" r={r} fill="none" stroke="var(--color-teal-50)" strokeWidth="4" />
         <circle
           cx="26"
           cy="26"
           r={r}
           fill="none"
           stroke={score >= 80 ? "var(--color-teal-700)" : "var(--color-amber-400)"}
-          strokeWidth="5"
+          strokeWidth="4"
           strokeLinecap="round"
           strokeDasharray={`${(score / 100) * circumference} ${circumference}`}
         />
       </svg>
-      <span className="absolute inset-0 flex flex-col items-center justify-center leading-none">
-        <span className="text-base font-bold text-teal-900">{score}</span>
-        <span className="text-[0.6rem] font-medium uppercase tracking-wide text-muted">match</span>
+      <span className="absolute inset-0 flex flex-col items-center justify-center gap-0.5 leading-none">
+        <span className="text-[0.95rem] font-bold tabular-nums text-teal-900">{score}</span>
+        <span className="text-[0.5rem] font-semibold uppercase tracking-[0.08em] text-muted">
+          match
+        </span>
       </span>
     </div>
   );

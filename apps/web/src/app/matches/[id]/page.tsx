@@ -23,7 +23,6 @@ import {
   CrisisNotice,
   DiffIcon,
   InfoIcon,
-  Notice,
   ScoreRing,
 } from "@/components/ui";
 import { ApiError, matchApi } from "@/lib/api";
@@ -56,6 +55,8 @@ async function Results({ params }: { params: PageProps<"/matches/[id]">["params"
   const timeZone = timezoneOf(intake.state);
   const groups = groupResults(match.results);
   const firstClose = groups.findIndex((g) => g.key.startsWith("close:"));
+  const fullCount = match.results.filter((r) => r.match_type === "full").length;
+  const closeCount = match.results.length - fullCount;
 
   return (
     <div className="animate-rise">
@@ -66,10 +67,23 @@ async function Results({ params }: { params: PageProps<"/matches/[id]">["params"
         <h1 className="mt-2 font-display text-4xl leading-tight text-teal-800">
           {match.supply_gap
             ? "We'll help you find care"
-            : match.source === "rematch"
-              ? "Here are some new clinicians for you"
-              : `${match.results.length} clinicians who fit you`}
+            : fullCount === 0
+              ? "Here are your closest fits"
+              : match.source === "rematch"
+                ? "Here are some new clinicians for you"
+                : fullCount === 1
+                  ? "1 clinician who fits you"
+                  : `${fullCount} clinicians who fit you`}
         </h1>
+        {!match.supply_gap && (
+          <p className="mt-2 text-[1.05rem] text-teal-900/80">
+            {fullCount === 0
+              ? "No one matched every preference right now. Each card shows what's different."
+              : closeCount > 0
+                ? `Plus ${closeCount} more ${closeCount === 1 ? "option" : "options"} below, if you'd like more choice.`
+                : "Each one matches what you asked for."}
+          </p>
+        )}
         <div className="mt-4 flex flex-wrap items-center gap-2">
           {preferenceChips(match).map((chip) => (
             <Chip key={chip} tone="plain">
@@ -85,14 +99,11 @@ async function Results({ params }: { params: PageProps<"/matches/[id]">["params"
         </div>
       </header>
 
-      <div className="mt-6 space-y-3">
-        {match.show_crisis_resources && <CrisisNotice />}
-        {match.relaxations.map((r) => (
-          <Notice key={r.preference} tone="warm" icon={<InfoIcon />}>
-            {r.message}
-          </Notice>
-        ))}
-      </div>
+      {match.show_crisis_resources && (
+        <div className="mt-6">
+          <CrisisNotice />
+        </div>
+      )}
 
       {match.supply_gap ? (
         <Card className="mt-8 p-8 text-center">
@@ -111,12 +122,7 @@ async function Results({ params }: { params: PageProps<"/matches/[id]">["params"
           {groups.map((group, index) => (
             <section key={group.key} aria-labelledby={`group-${index}`}>
               {index === firstClose && (
-                <div className="mb-5 border-t border-teal-800/10 pt-8">
-                  <h2 className="font-display text-2xl text-teal-800">Close matches</h2>
-                  <p className="mt-1 text-[0.95rem] text-muted">
-                    Each one differs from what you asked for in a way we spell out below.
-                  </p>
-                </div>
+                <MoreOptionsIntro relaxations={match.relaxations} standalone={firstClose === 0} />
               )}
               <h3
                 id={`group-${index}`}
@@ -212,6 +218,47 @@ function MatchCard({
         timeZone={timeZone}
       />
     </Card>
+  );
+}
+
+/**
+ * Opens the close-matches section: why these clinicians are here, framed as extra choice.
+ * When nobody matched every preference it sits at the top, without the divider.
+ */
+function MoreOptionsIntro({
+  relaxations,
+  standalone,
+}: {
+  relaxations: MatchResponse["relaxations"];
+  standalone: boolean;
+}) {
+  return (
+    <div className={standalone ? "mb-6" : "mb-6 border-t border-teal-800/10 pt-8"}>
+      {!standalone && (
+        <>
+          <h2 className="font-display text-2xl text-teal-800">More options</h2>
+          <p className="mt-1 text-[0.95rem] text-teal-900/80">
+            Close fits, in case you&rsquo;d like more choice. Each card shows how it differs from
+            what you asked for.
+          </p>
+        </>
+      )}
+      {relaxations.length > 0 && (
+        <ul className="mt-3 space-y-1.5 rounded-2xl bg-paper/70 px-4 py-3 ring-1 ring-teal-800/8">
+          {relaxations.map((r) => (
+            <li
+              key={r.preference}
+              className="flex gap-2.5 text-sm leading-relaxed text-teal-900/85"
+            >
+              <span className="mt-0.5 shrink-0 text-teal-700">
+                <InfoIcon />
+              </span>
+              {r.message}
+            </li>
+          ))}
+        </ul>
+      )}
+    </div>
   );
 }
 

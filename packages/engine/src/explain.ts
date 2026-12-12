@@ -175,15 +175,15 @@ export function relaxationMessage(preference: RelaxablePreference, intake: Patie
   const state = labelOf(STATES, intake.state);
   switch (preference) {
     case "language":
-      return `We couldn't find enough clinicians in ${state} who speak ${labelOf(LANGUAGES, intake.language)} right now, so we've included close matches who don't. A Care Navigator can help you find interpretation support.`;
+      return `Some don't speak ${labelOf(LANGUAGES, intake.language)}: few clinicians in ${state} do right now. A Care Navigator can help arrange interpretation support.`;
     case "insurance":
-      return `Few clinicians in ${state} accept ${labelOf(INSURERS, intake.insurance_provider)} and match your other preferences, so we've included some who are out-of-network.`;
+      return `Some are out-of-network, because few clinicians in ${state} accept ${labelOf(INSURERS, intake.insurance_provider)} and match your other preferences. A Care Navigator can check your out-of-network benefits or self-pay options.`;
     case "gender":
-      return "We've included a few clinicians who don't match your gender preference, so you have more options.";
+      return "Some don't match your gender preference.";
     case "specialty":
-      return "We've included clinicians who don't list your exact focus areas.";
+      return "Some don't list your exact focus areas.";
     case "time_slots":
-      return "We've included clinicians whose openings fall outside your preferred times.";
+      return "Some have openings outside your preferred times.";
   }
 }
 
