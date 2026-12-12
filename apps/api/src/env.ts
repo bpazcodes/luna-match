@@ -10,8 +10,8 @@ export const env = {
   /** Demo-grade shared passcode for /ops. Real access would use SSO + roles. */
   opsPasscode: process.env.OPS_PASSCODE ?? "luna-ops-demo",
   /** Model for natural-language explanations. The template fallback needs no key. */
-  explainModel: process.env.EXPLAIN_MODEL ?? "claude-opus-5-5",
-  explainEnabled: Boolean(process.env.ANTHROPIC_API_KEY || process.env.ANTHROPIC_AUTH_TOKEN),
+  explainModel: process.env.EXPLAIN_MODEL ?? "gpt-6.2-sol",
+  explainEnabled: Boolean(process.env.OPENAI_API_KEY),
   /** The mock scheduling service's own API key (it behaves like a third-party vendor). */
   schedulingApiKey: process.env.SCHEDULING_API_KEY ?? "mock-scheduling-key",
   /** Leave empty to call the scheduling service mounted in this same process. */

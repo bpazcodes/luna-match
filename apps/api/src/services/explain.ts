@@ -1,15 +1,15 @@
 /**
  * GET /match/explain: a natural-language explanation of why a clinician was matched.
  *
- * Claude writes it from the engine's structured breakdown only. The engine has already
+ * An OpenAI model writes it from the engine's structured breakdown only. The engine has already
  * decided the ranking; the model just puts that decision into warm, plain words. If there is
  * no API key, the call fails, times out or is declined, a template writes it instead, so the
  * endpoint always answers. Explanations are cached per match and clinician.
  *
  * Privacy: the prompt carries the patient's matching preferences (state, language, needs…)
- * and fictional clinician data. No name, contact details or patient reference is sent.
+ * and fictional clinician data. No name, contact details or patient reference is sent, and
+ * the request asks OpenAI not to store the response (store: false).
  */
-import Anthropic from "@anthropic-ai/sdk";
 import {
   APPROACH_TAGS,
   type Clinician,
@@ -24,6 +24,7 @@ import {
   TIME_SLOTS,
 } from "@luna/shared";
 import { eq } from "drizzle-orm";
+import OpenAI from "openai";
 import { explanations } from "../db/schema";
 import type { Deps } from "../deps";
 import { clinicianSource } from "../sources";
@@ -74,7 +75,7 @@ export const templateExplainer: Explainer = {
   },
 };
 
-// ── Claude ──────────────────────────────────────────────────────────────────
+// ── OpenAI ──────────────────────────────────────────────────────────────────
 
 const SYSTEM_PROMPT = `You write the short "Why this match?" note a patient reads on LunaJoy, a virtual mental health practice for women, including during pregnancy and after birth.
 
@@ -134,37 +135,38 @@ export function explainFacts({ run, result, clinician }: ExplainInput) {
   };
 }
 
-export function createClaudeExplainer(options: {
+export function createOpenAIExplainer(options: {
   model: string;
-  client?: Anthropic;
+  client?: OpenAI;
   fallback?: Explainer;
 }): Explainer {
-  const client = options.client ?? new Anthropic();
+  const client = options.client ?? new OpenAI();
   const fallback = options.fallback ?? templateExplainer;
 
   return {
     async explain(input) {
       try {
-        const response = await client.beta.messages.create(
+        const response = await client.responses.create(
           {
             model: options.model,
-            max_tokens: 2000,
             // Low effort: a short, grounded paragraph doesn't need deep reasoning.
-            output_config: { effort: "low" },
-            // If the model declines, the API retries on a fallback model in the same call.
-            betas: ["server-side-fallback-2026-07-01"],
-            fallbacks: "default",
-            system: SYSTEM_PROMPT,
-            messages: [{ role: "user", content: JSON.stringify(explainFacts(input), null, 2) }],
+            reasoning: { effort: "low" },
+            instructions: SYSTEM_PROMPT,
+            input: JSON.stringify(explainFacts(input), null, 2),
+            max_output_tokens: 2000,
+            // Nothing to keep on OpenAI's side: the text is cached here, per match.
+            store: false,
           },
           { timeout: 20_000, maxRetries: 1 },
         );
-        if (response.stop_reason === "refusal") return fallback.explain(input);
 
-        const text = response.content
-          .flatMap((block) => (block.type === "text" ? [block.text] : []))
-          .join("")
-          .trim();
+        // A refusal arrives as a "refusal" content part; an incomplete answer has a reason.
+        const refused = response.output.some(
+          (item) => item.type === "message" && item.content.some((part) => part.type === "refusal"),
+        );
+        if (refused || response.status !== "completed") return fallback.explain(input);
+
+        const text = response.output_text.trim();
         if (!text) return fallback.explain(input);
         return { text, source: "llm", model: response.model };
       } catch (error) {

@@ -1,4 +1,4 @@
-/** Production wiring: real database, real clock, Claude (if a key is set), the live feed. */
+/** Production wiring: real database, real clock, an OpenAI explainer (if a key is set), the live feed. */
 import { openDb } from "./db/client";
 import { isSeeded, seedDatabase } from "./db/seed";
 import type { Deps } from "./deps";
@@ -7,7 +7,7 @@ import { createSchedulingClient, type FetchLike } from "./scheduling/client";
 import { AvailabilityFeed } from "./scheduling/feed";
 import { topUpSlots } from "./scheduling/service";
 import { createEscalationSink } from "./services/escalations";
-import { createClaudeExplainer, templateExplainer } from "./services/explain";
+import { createOpenAIExplainer, templateExplainer } from "./services/explain";
 import { clinicianSource } from "./sources";
 
 const clock = () => new Date().toISOString();
@@ -38,7 +38,7 @@ export function buildDeps(
     }),
     schedulingApiKey: env.schedulingApiKey,
     explainer: env.explainEnabled
-      ? createClaudeExplainer({ model: env.explainModel })
+      ? createOpenAIExplainer({ model: env.explainModel })
       : templateExplainer,
     escalations: createEscalationSink({
       db,

@@ -2,7 +2,7 @@
 import { MatchResponseSchema } from "@luna/shared";
 import { describe, expect, it } from "vitest";
 import { schedulingSlots } from "./db/schema";
-import { createClaudeExplainer, templateExplainer } from "./services/explain";
+import { createOpenAIExplainer, templateExplainer } from "./services/explain";
 import { buildTestApp, intake } from "./test-helpers";
 
 describe("POST /match", () => {
@@ -167,18 +167,21 @@ describe("GET /match/explain", () => {
     ).toBe(404);
   });
 
-  it("uses Claude's text when the call succeeds", async () => {
-    const fake = fakeClaude(async () => ({
-      stop_reason: "end_turn",
-      model: "claude-opus-5-5",
-      content: [{ type: "text", text: "Victor speaks Spanish and is in-network." }],
+  it("uses the model's text when the call succeeds", async () => {
+    const text = "Victor speaks Spanish and is in-network.";
+    const fake = fakeOpenAI(async () => ({
+      status: "completed",
+      model: "gpt-6.2-sol",
+      output_text: text,
+      output: [{ type: "message", content: [{ type: "output_text", text }] }],
     }));
     const api = buildTestApp({
-      explainer: createClaudeExplainer({ model: "claude-opus-5-5", client: fake.client }),
+      explainer: createOpenAIExplainer({ model: "gpt-6.2-sol", client: fake.client }),
     });
     const match = (await api.post("/match", intake)).json;
     const res = await api.get(`/match/explain?match_id=${match.match_id}`);
-    expect(res.json).toMatchObject({ source: "llm", model: "claude-opus-5-5" });
+    expect(res.json).toMatchObject({ source: "llm", model: "gpt-6.2-sol" });
+    expect(fake.calls[0]).toMatchObject({ store: false });
 
     // Data minimization: the prompt carries preferences, never the patient reference.
     const prompt = JSON.stringify(fake.calls[0]);
@@ -186,16 +189,28 @@ describe("GET /match/explain", () => {
     expect(prompt).toContain("Spanish");
   });
 
-  it("falls back to the template when Claude errors or declines", async () => {
+  it("falls back to the template when the model errors, declines or stops early", async () => {
     for (const behavior of [
       async () => {
         throw new Error("network down");
       },
-      async () => ({ stop_reason: "refusal", model: "x", content: [] }),
+      async () => ({
+        status: "completed",
+        model: "x",
+        output_text: "",
+        output: [{ type: "message", content: [{ type: "refusal", refusal: "No." }] }],
+      }),
+      async () => ({
+        status: "incomplete",
+        incomplete_details: { reason: "max_output_tokens" },
+        model: "x",
+        output_text: "Victor",
+        output: [{ type: "message", content: [{ type: "output_text", text: "Victor" }] }],
+      }),
     ]) {
-      const fake = fakeClaude(behavior);
+      const fake = fakeOpenAI(behavior);
       const api = buildTestApp({
-        explainer: createClaudeExplainer({ model: "claude-opus-5-5", client: fake.client }),
+        explainer: createOpenAIExplainer({ model: "gpt-6.2-sol", client: fake.client }),
       });
       const match = (await api.post("/match", intake)).json;
       const res = await api.get(`/match/explain?match_id=${match.match_id}`);
@@ -221,16 +236,14 @@ describe("GET /match/explain", () => {
   });
 });
 
-/** A stand-in for the Anthropic client: records requests, returns what `respond` gives. */
-function fakeClaude(respond: () => Promise<unknown>) {
+/** A stand-in for the OpenAI client: records requests, returns what `respond` gives. */
+function fakeOpenAI(respond: () => Promise<unknown>) {
   const calls: unknown[] = [];
   const client = {
-    beta: {
-      messages: {
-        create: async (params: unknown) => {
-          calls.push(params);
-          return respond();
-        },
+    responses: {
+      create: async (params: unknown) => {
+        calls.push(params);
+        return respond();
       },
     },
   };

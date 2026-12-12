@@ -16,6 +16,6 @@ if (env.feedEnabled) deps.feed.start();
 serve({ fetch: ready.fetch, port: env.port }, (info) => {
   console.log(`Luna Match API on http://localhost:${info.port} · docs at /docs`);
   console.log(
-    `Explanations: ${env.explainEnabled ? `Claude (${env.explainModel})` : "template (no API key)"}`,
+    `Explanations: ${env.explainEnabled ? `OpenAI (${env.explainModel})` : "template (no API key)"}`,
   );
 });

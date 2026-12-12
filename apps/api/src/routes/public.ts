@@ -86,7 +86,7 @@ const explainRoute = createRoute({
   tags: ["Matching"],
   summary: "Explain a match in plain language",
   description:
-    "Explains why a clinician (the top match by default) was matched, in warm, plain words. Written by Claude from the engine's breakdown, with a template fallback so it always answers. Cached per match and clinician.",
+    "Explains why a clinician (the top match by default) was matched, in warm, plain words. Written by an OpenAI model from the engine's breakdown, with a template fallback so it always answers. Cached per match and clinician.",
   request: {
     query: z.object({
       match_id: z.string(),
