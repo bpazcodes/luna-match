@@ -8,11 +8,11 @@ Built for LunaJoy's technical challenge. It matches patients to clinicians with 
 
 ## Live demo
 
-|                       | Link                                                                       |
-| --------------------- | -------------------------------------------------------------------------- |
-| Patient app           | _added after deployment_                                                   |
-| Care team console     | _patient app URL_ + `/ops` (sign-in is pre-filled: just click **Sign in**) |
-| API docs (Swagger UI) | _API URL_ + `/docs`                                                        |
+|                       | Link                                                                                  |
+| --------------------- | ------------------------------------------------------------------------------------- |
+| Patient app           | https://luna-match-dun.vercel.app                                                     |
+| Care team console     | https://luna-match-dun.vercel.app/ops (sign-in is pre-filled: just click **Sign in**) |
+| API docs (Swagger UI) | https://api-production-bf67f4f2.up.railway.app/docs                                   |
 
 Console access is a demo passcode (`luna-ops-demo`), pre-filled on the sign-in page. A real deployment would use single sign-on with roles.
 
