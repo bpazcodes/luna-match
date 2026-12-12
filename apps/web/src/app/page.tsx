@@ -25,11 +25,12 @@ export default function Home() {
             Therapy &amp; medication management
           </p>
           <h1 className="mt-4 font-display text-[2.6rem] leading-[1.08] text-teal-800 sm:text-6xl">
-            Let&rsquo;s find a clinician who fits you.
+            Care that fits your life right now.
           </h1>
           <p className="mt-5 max-w-lg text-lg leading-relaxed text-teal-900/80">
-            Answer a few gentle questions. In about two minutes we&rsquo;ll show you licensed
-            clinicians in your state who take your insurance and have openings soon.
+            Tell us a little about what you&rsquo;re going through and what matters to you. In about
+            two minutes, you&rsquo;ll see clinicians licensed in your state, starting with the best
+            fit.
           </p>
           <div className="mt-8 flex flex-wrap items-center gap-4">
             <Link href="/intake" className={buttonClasses("primary", "lg")}>
