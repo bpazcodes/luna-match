@@ -1,5 +1,11 @@
 /** Settings read from the environment, with safe local defaults. See .env.example. */
+import { existsSync } from "node:fs";
 import { fileURLToPath } from "node:url";
+
+// Load apps/api/.env when it exists. Variables already set in the environment win,
+// and tests never read it.
+const ENV_FILE = fileURLToPath(new URL("../.env", import.meta.url));
+if (!process.env.VITEST && existsSync(ENV_FILE)) process.loadEnvFile(ENV_FILE);
 
 const DEFAULT_DB = fileURLToPath(new URL("../.data/luna.db", import.meta.url));
 

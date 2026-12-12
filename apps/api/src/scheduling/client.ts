@@ -27,12 +27,27 @@ export function createSchedulingClient(options: {
   baseUrl: string;
   apiKey: string;
   fetch: FetchLike;
+  /** Give up on a vendor call after this long (default 5 s). */
+  timeoutMs?: number;
 }): SchedulingClient {
   const call = async (path: string, init: RequestInit = {}) => {
-    const res = await options.fetch(`${options.baseUrl}/mock-scheduling${path}`, {
-      ...init,
-      headers: { "content-type": "application/json", "x-api-key": options.apiKey, ...init.headers },
-    });
+    let res: Response;
+    try {
+      res = await options.fetch(`${options.baseUrl}/mock-scheduling${path}`, {
+        ...init,
+        headers: {
+          "content-type": "application/json",
+          "x-api-key": options.apiKey,
+          ...init.headers,
+        },
+        signal: init.signal ?? AbortSignal.timeout(options.timeoutMs ?? 5000),
+      });
+    } catch (error) {
+      if (error instanceof Error && error.name === "TimeoutError") {
+        throw new SchedulingError(504, "timeout");
+      }
+      throw error;
+    }
     if (!res.ok) {
       const body = (await res.json().catch(() => ({}))) as { error?: string };
       throw new SchedulingError(res.status, body.error ?? "unknown");

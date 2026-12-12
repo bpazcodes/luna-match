@@ -56,11 +56,11 @@ export function templateExplanation({ result, clinician }: ExplainInput): string
     result.match_type === "full"
       ? result.rank === 1
         ? "your strongest match"
-        : "a strong match for everything you asked for"
+        : "a strong match"
       : "a close match";
   const reasons = result.explanation.split(" · ").map(lowerFirst).join(", ");
   const sentences = [
-    `${clinician.full_name}, ${clinician.credentials}, is ${standing} (${result.score}/100).`,
+    `${clinician.full_name}, ${clinician.credentials}, is ${standing}.`,
     `Why ${name}: ${reasons}.`,
   ];
   if (result.differences.length > 0) {

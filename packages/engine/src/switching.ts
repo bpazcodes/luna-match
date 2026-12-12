@@ -56,6 +56,6 @@ export function switchMessage(decision: SwitchDecision, clinicianFirstName: stri
     case "rematch_unlocked":
       return `Thank you for giving it another try. Let's find you a better fit. A Care Navigator has been told and may reach out to help.`;
     case "urgent_rematch":
-      return `Thank you for telling us. You won't be matched with ${clinicianFirstName} again, and a Care Navigator will contact you shortly. If you are in crisis, call or text 988.`;
+      return `Thank you for telling us. You won't be matched with ${clinicianFirstName} again, and a Care Navigator has been alerted. If you are in crisis, call or text 988.`;
   }
 }

@@ -36,7 +36,7 @@ const FEATURE_HINTS: Record<FeatureId, string> = {
   language: "Speaks the patient's language",
   gender: "Matches a stated gender preference",
   time_slots: "Has openings in the patient's preferred times",
-  clinical_depth: "Perinatal certification, trauma-informed, LGBTQ+ affirming",
+  clinical_depth: "Perinatal certification, trauma-informed, culturally responsive",
 };
 
 const toDraft = (c: EngineConfig, version: number): Draft => {
