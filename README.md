@@ -63,7 +63,7 @@ TypeScript end to end: Next.js 16, Node 26 with Hono and OpenAPI, zod schemas sh
 ```
 apps/web        patient app + Care team console
 apps/api        matching API, care flow, ops API, mock scheduling vendor, live feed
-packages/engine pure matching logic (no I/O), 78 tests
+packages/engine pure matching logic (no I/O), 82 tests
 packages/shared zod schemas, types, vocabulary
 data/           83 fictional clinicians
 docs/           architecture, matching logic, data model, API, PRD, compliance, runbook, metrics, decisions
@@ -72,7 +72,14 @@ deck/           slides for the live walkthrough
 
 ## Run it locally
 
-Requirements: **Node 26** (see `.nvmrc`) and **pnpm 11**.
+Requirements: **Node 26** (see `.nvmrc`; the engine uses its built-in `Temporal`) and **pnpm 11**. Node 26 no longer bundles Corepack, so install pnpm with npm if you don't have it:
+
+```bash
+nvm install            # or any other way to get Node 26
+npm install -g pnpm@11
+```
+
+Then, from the repository folder:
 
 ```bash
 pnpm install
@@ -87,7 +94,7 @@ The API creates and seeds its SQLite database on first start. No environment var
 | Command                | What it does                                      |
 | ---------------------- | ------------------------------------------------- |
 | `pnpm dev`             | API and web app with hot reload                   |
-| `pnpm test`            | All 131 tests (schemas, engine, API)              |
+| `pnpm test`            | All 135 tests (schemas, engine, API)              |
 | `pnpm typecheck`       | TypeScript across the workspace                   |
 | `pnpm lint`            | Biome lint and format check                       |
 | `pnpm demo:match`      | Prints the worked examples used in the docs       |
@@ -95,7 +102,7 @@ The API creates and seeds its SQLite database on first start. No environment var
 
 ## Deploying
 
-- **API → Railway.** Root: repository; start: `pnpm --filter @luna/api start`. Add a volume and set `DATABASE_PATH` to a file on it (e.g. `/data/luna.db`). Set `WEB_ORIGIN` to the web URL, and optionally `OPENAI_API_KEY` and `OPS_PASSCODE`.
+- **API → Railway.** Root: repository; start: `pnpm --filter @luna/api start`. No build step is needed (the API runs TypeScript with tsx), so set the build command to a no-op, e.g. `RAILPACK_BUILD_CMD="echo skip"`; otherwise the default build also compiles the web app. Add a volume and set `DATABASE_PATH` to a file on it (e.g. `/data/luna.db`). Set `WEB_ORIGIN` to the web URL, and optionally `OPENAI_API_KEY` and `OPS_PASSCODE`.
 - **Web → Vercel.** Root directory: `apps/web`. Set `API_URL` to the Railway URL. If you change `OPS_PASSCODE`, set `OPS_DEMO_PASSCODE` to match, or leave it empty to turn off the pre-filled sign-in.
 
 ## Limitations

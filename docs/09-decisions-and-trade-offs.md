@@ -19,7 +19,7 @@ The choices most worth discussing, and what this version deliberately leaves out
 ### The engine is a pure library
 
 **Decision:** no database, network or clock inside `packages/engine`; the API passes everything in, including the time.
-**Why:** same input, same output. That makes the logic easy to test (78 tests), to reuse elsewhere in LunaHub (re-matching, scheduling, retention) and to replay for audit.
+**Why:** same input, same output. That makes the logic easy to test (82 tests), to reuse elsewhere in LunaHub (re-matching, scheduling, retention) and to replay for audit.
 
 ### Everything needed to replay is stored with each match
 
