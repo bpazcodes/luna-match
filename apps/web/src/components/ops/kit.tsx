@@ -1,5 +1,6 @@
 /** Building blocks for the console: calmer and denser than the patient app. */
-import type { ReactNode } from "react";
+import { type ReactNode, useId } from "react";
+import { InfoIcon } from "@/components/ui";
 import { cn } from "@/lib/cn";
 
 export function PageHeader({
@@ -58,21 +59,48 @@ export function Stat({
   label,
   value,
   hint,
+  info,
   tone = "default",
 }: {
   label: string;
   value: ReactNode;
   hint?: ReactNode;
+  /** What the number means and how it's counted, shown in a tooltip next to the label. */
+  info?: string;
   tone?: "default" | "alert";
 }) {
+  const tipId = useId();
   return (
     <div
       className={cn(
-        "rounded-2xl border bg-paper px-4 py-3.5",
+        "relative rounded-2xl border bg-paper px-4 py-3.5",
         tone === "alert" ? "border-clay-700/30 bg-clay-50" : "border-teal-800/10",
       )}
     >
-      <p className="text-xs font-medium text-muted">{label}</p>
+      <div className="flex items-center gap-1">
+        <p className="text-xs font-medium text-muted">{label}</p>
+        {info && (
+          // Opens on hover and on keyboard focus (or a tap on touch screens). It spans the
+          // card's width below it, so it never runs off the edge of the screen.
+          <div className="group/tip">
+            <button
+              type="button"
+              aria-label={`About ${label}`}
+              aria-describedby={tipId}
+              className="-m-1 flex rounded-full p-1 text-teal-700/60 transition-colors hover:text-teal-700 focus-visible:text-teal-700 focus-visible:outline-2 focus-visible:outline-teal-600 [&_svg]:size-3.5"
+            >
+              <InfoIcon />
+            </button>
+            <p
+              id={tipId}
+              role="tooltip"
+              className="pointer-events-none invisible absolute inset-x-0 top-full z-20 mt-2 rounded-xl bg-teal-900 px-3.5 py-2.5 text-xs leading-relaxed text-paper opacity-0 shadow-lg transition-opacity duration-150 group-hover/tip:visible group-hover/tip:opacity-100 group-focus-within/tip:visible group-focus-within/tip:opacity-100"
+            >
+              {info}
+            </p>
+          </div>
+        )}
+      </div>
       <p className="mt-1 font-display text-3xl tabular-nums text-teal-900">{value}</p>
       {hint && <p className="mt-0.5 text-xs text-muted">{hint}</p>}
     </div>

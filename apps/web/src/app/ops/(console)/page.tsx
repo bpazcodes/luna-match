@@ -43,32 +43,43 @@ async function Overview() {
       <div className="grid grid-cols-2 gap-3 md:grid-cols-4">
         <Stat
           label="Matches"
+          info="Every time the engine ranked clinicians in the last 7 days, from a new intake or from a patient asking to switch (re-match)."
           value={o.matches}
           hint={`${o.matches_by_source.intake} intake · ${o.matches_by_source.rematch} re-match`}
         />
         <Stat
           label="Full-match rate"
+          info="Share of matches where at least 3 clinicians met every preference, so nothing had to be relaxed. A low rate points to thin supply for a state, language or insurer. Matches with nobody eligible at all are left out."
           value={percent(o.full_match_rate)}
           hint="Nothing had to be relaxed"
         />
         <Stat
           label="Top match in-network"
+          info="Share of matches whose first result accepts the patient's insurance plan. Self-pay patients count as not in-network."
           value={percent(o.top_match_in_network_rate)}
           hint="Top result takes their plan"
         />
         <Stat
           label="Top match open ≤72h"
+          info="Share of matches whose first result has an opening in the next 3 days, the brief's definition of “available”."
           value={percent(o.top_match_available_72h_rate)}
           hint="Can be seen within 3 days"
         />
-        <Stat label="Average top score" value={o.average_top_score ?? "–"} hint="Fit out of 100" />
+        <Stat
+          label="Average top score"
+          info="Average match score (0 to 100) of the first result: how well the best option fits what patients asked for. Load balancing and boosts change the order, never this score."
+          value={o.average_top_score ?? "–"}
+          hint="Fit out of 100"
+        />
         <Stat
           label="Match → booking"
+          info="Share of matches that led to a booked first session. This is the north-star metric."
           value={percent(o.match_to_booking_rate)}
           hint="Matches that led to a booking"
         />
         <Stat
           label="Open escalations"
+          info="Cases waiting for a Care Navigator: safety concerns, urgent patients with no opening within 72 hours, supply gaps and re-match requests. Counts every open case, not just the last 7 days."
           value={o.escalations_open.total}
           hint={
             <Link href="/ops/escalations" className="underline underline-offset-2">
@@ -79,6 +90,7 @@ async function Overview() {
         />
         <Stat
           label="Match latency"
+          info="How long the engine takes to rank clinicians. p50 is the typical match; p95 is the slowest 1 in 20."
           value={o.latency_ms.p50 === null ? "–" : `${Math.round(o.latency_ms.p50)} ms`}
           hint={o.latency_ms.p95 === null ? "p50" : `p50 · p95 ${Math.round(o.latency_ms.p95)} ms`}
         />
