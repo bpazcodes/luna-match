@@ -1,6 +1,7 @@
 import type { Metadata } from "next";
 import { Figtree, Fraunces } from "next/font/google";
 import Link from "next/link";
+import { DemoBar } from "@/components/demo-bar";
 import { MoonMark } from "@/components/moon-mark";
 import "./globals.css";
 
@@ -27,7 +28,8 @@ export default function RootLayout({ children }: LayoutProps<"/">) {
         >
           Skip to content
         </a>
-        <header className="mx-auto flex w-full max-w-5xl items-center justify-between px-5 py-5 sm:px-8">
+        <DemoBar />
+        <header className="mx-auto flex w-full max-w-5xl items-center px-5 py-5 sm:px-8">
           <Link
             href="/"
             className="flex items-center gap-2.5 text-teal-800"
@@ -36,9 +38,6 @@ export default function RootLayout({ children }: LayoutProps<"/">) {
             <MoonMark className="size-8" />
             <span className="font-display text-xl tracking-tight">Luna Match</span>
           </Link>
-          <span className="rounded-full border border-teal-800/15 bg-paper/70 px-3 py-1 text-xs font-medium text-muted">
-            Candidate prototype
-          </span>
         </header>
         <main id="main" className="flex-1">
           {children}
